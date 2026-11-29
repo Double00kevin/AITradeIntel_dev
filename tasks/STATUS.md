@@ -1,0 +1,50 @@
+# Assignment status
+
+Last updated: 2026-11-29 (I-001).
+
+| ID | Assignment | Status | Record in this repository |
+|---|---|---|---|
+| D-001 | Multi-AI orchestration research | **Complete** | `research/D-001-multi-ai-orchestration.md` |
+| D-002 | Market data discovery | **Complete** (the document labels itself PARTIAL; see its "Why PARTIAL" note) | `research/D-002-market-data-discovery.md` |
+| D-003 | Financial market knowledge base, 12 documents (00–11) | **Complete** | `knowledge/` (current); `research/archive/D-003-superseded-originals/` (superseded six) |
+| V-001 | Validation of D-003 | **Complete**; four material findings (F01–F04) | No V-001 report on file. Findings are described in `research/D-004-changelog.md` |
+| D-004 | Corrections to six D-003 documents | **Complete**; corrections applied (32 edits) | `research/D-004-changelog.md`; corrected files in `knowledge/` |
+| T-001 | Alfred pre-market pilot | **Scheduled** for 2026-11-30, 7:00 AM Central; results pending | None yet |
+| T-002 | Cross-AI delegation test | **Passed**; native Codex and Grok Build delegation demonstrated | `tasks/results/T-002 Cross-AI Delegation Report.md` |
+| P-001 | Initial architecture | **Approved** | No P-001 document on file |
+| I-001 | Establish the authoritative project repository | **Current** (this assignment) | `tasks/I-001.md` |
+| I-002 | Cross-agent knowledge access | Pending | — |
+| I-003 | Analytical skills | Pending | — |
+| I-004 | Operational workflows | Pending | — |
+| I-005 | Initial quantitative research | Pending | — |
+
+## Unresolved limitations and research gaps
+
+This section only records limitations already documented in the deliverables. No new research was done to produce it.
+
+**Repository records**
+- The V-001 report, the P-001 architecture document and the T-001 results are not in the repository. Their statuses above come from the owner's I-001 brief.
+
+**D-001: multi-AI orchestration** (see D-001 §9, "Remaining uncertainties")
+- xAI's terms for scripted use of a subscription are UNKNOWN.
+- Grok Build support on Windows is UNKNOWN.
+- Some Claude and Codex behaviours are experimental or about to change, such as the `--bare` default and the Codex app server.
+
+**D-002: market data** (see D-002 "Why PARTIAL", §5 "Historical data gaps", §8 and §9 "Unresolved questions")
+- moomoo's terms for storing API data were not found.
+- TradingView and MenthorQ terms forbid building archives from their data.
+- There is no licensed source of historical consensus.
+- Nothing was tested on the owner's PC (SchwabGateway, OpenD, thinkorswim).
+
+**D-003: knowledge base** (see D-003-11 §3 "Open conflicts", U1–U14, and §5 "Research gaps")
+- No historical reaction was checked against minute-level ES or NQ data, so intraday sequences are UNVERIFIED.
+- No archived consensus or market-implied expectations were retrieved.
+- Several primary documents remain unread: NYSE Rule 7.12, CME Rules 358/359, seven inverse ETF prospectuses.
+- About 90 research hypotheses exist; none has been tested.
+- D-003-11 §5.4 lists a recommended verification pass. It has not been started.
+
+**T-002: delegation** (see the report's "Limitations, failures and manual interventions")
+- Codex needs an explicit `--model` override.
+- The Grok plugin's readiness check can report ready when the CLI is not signed in.
+- Relayed text from the subagents is not audit-grade.
+- `OPENAI_API_KEY` is set at user level and should be watched under the no-API-billing rule.

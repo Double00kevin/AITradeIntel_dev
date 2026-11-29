@@ -1,0 +1,43 @@
+# Local agent settings and authentication caches
+.claude/settings.local.json
+.claude/*.local.*
+.codex/
+.grok/
+*.token
+*credentials*
+*secret*
+auth*.json
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary and OS files
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Market data (restricted or licensed; not committed without approval)
+data/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.dbn
+*.dbn.zst
+*.zst
+*.db
+*.sqlite
