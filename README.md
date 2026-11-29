@@ -4,7 +4,13 @@ An AI-assisted trading intelligence project. It supports pre-market intelligence
 
 It is **not** a trading platform, an execution system or a signal generator. Nothing here places trades.
 
-This local folder is the authoritative repository. A cloud reference copy is planned in Google Drive (Master Trading / 08 - Projects / AITradeIntel_dev) but is not synchronized yet.
+## Where the project lives
+
+| Role | Location |
+|---|---|
+| **Authoritative repository** | This local folder, `C:\Users\doubl\Projects\AITradeIntel_dev`. All edits happen here. |
+| **Private backup** | [github.com/Double00kevin/AITradeIntel_dev](https://github.com/Double00kevin/AITradeIntel_dev) (private; remote `origin`) |
+| **Published reference copies** | Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev. The owner publishes these manually; there is no automatic sync. See [tasks/PUBLICATION.md](tasks/PUBLICATION.md). |
 
 ## Directory structure
 
@@ -24,7 +30,8 @@ AITradeIntel_dev/
 ├── skills/              Analytical skills (I-003, pending)
 ├── tasks/
 │   ├── STATUS.md        Assignment status, limitations, research gaps
-│   ├── I-001.md         This repository-setup assignment
+│   ├── PUBLICATION.md   Google Drive publication log and republication list
+│   ├── I-001.md         Repository-setup assignment record
 │   └── results/         Operational test results (T-002)
 └── decisions/
     └── DECISIONS.md     Decision log
@@ -35,7 +42,9 @@ AITradeIntel_dev/
 - Research phase complete: D-001, D-002 and D-003, validated by V-001 and corrected by D-004.
 - Cross-AI delegation test T-002 passed.
 - Initial architecture (P-001) approved.
-- I-001 (this repository) is complete. Next up is I-002, cross-agent knowledge access.
+- I-001 (this repository): **PASS**.
+- I-002 (cross-agent knowledge access): **in progress**. Codex, Claude Code and Grok Build have verified local access; Duet, Grok Bot and ChatGPT have verified Google Drive access. Alfred is deferred until T-001 completes, and final publication updates are still pending.
+- The repository is backed up to a private GitHub repository (I-002E).
 - T-001, the Alfred pre-market pilot, is scheduled for 2026-11-30 at 7:00 AM Central. Results are pending.
 
 `tasks/STATUS.md` has the full status table.

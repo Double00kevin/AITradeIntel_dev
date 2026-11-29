@@ -6,6 +6,7 @@ Decisions that shape this project. Each entry records the decision, who made it 
 - **Date:** 2026-11-29 · **Decided by:** owner (I-001 brief)
 - **Decision:** `C:\Users\doubl\Projects\AITradeIntel_dev` is the authoritative repository. Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev is a future cloud reference copy and is not synchronized yet.
 - **Consequence:** When copies disagree, this repository wins. Synchronizing to Drive needs owner approval.
+- **Update (2026-11-29):** DEC-006 adds a private GitHub backup and DEC-007 defines how Drive publication works. The local repository stays authoritative.
 
 ## DEC-002: The D-004 corrected versions supersede the D-003 originals
 - **Date:** 2026-11-29 · **Decided by:** owner (I-001 brief, following V-001 and D-004)
@@ -25,3 +26,15 @@ Decisions that shape this project. Each entry records the decision, who made it 
 - **Date:** 2026-11-29 · **Decided by:** owner (I-001 brief)
 - **Decision:** Git is used locally only. There is no remote and nothing is pushed. Credentials, environment files, authentication caches, temporary files, local agent settings and restricted market data are excluded.
 - **Implementation detail (I-001):** `.gitattributes` marks the research and knowledge folders `-text` so Git never rewrites their line endings and the stored files stay byte-identical to the delivered originals.
+- **Superseded in part by DEC-006 (2026-11-29):** the "no remote, nothing pushed" part no longer applies. The exclusion rules still apply.
+
+## DEC-006: Private GitHub repository as version-controlled backup
+- **Date:** 2026-11-29 · **Decided by:** owner (I-002E brief)
+- **Decision:** `https://github.com/Double00kevin/AITradeIntel_dev` (private) is connected as Git remote `origin`, and `main` tracks `origin/main`. It is a backup of the local history, not a second place to edit.
+- **Rules:** No force-pushes, no history rewrites and no visibility changes. The `.gitignore` exclusions (credentials, environment files, auth caches, local agent settings, market data) still apply to everything pushed.
+- **First push:** baseline `481d7e7dd463d11f59563dfbe4e6310b70dc69e7`. The repository was verified as private and empty before the push.
+
+## DEC-007: Google Drive copies are published manually
+- **Date:** 2026-11-29 · **Decided by:** owner (I-002E brief)
+- **Decision:** The Google Drive folder holds published reference copies for agents that only have Drive access. The owner publishes them by hand. No automatic sync is set up, and none may be set up without owner approval.
+- **Consequence:** Drive copies can lag behind the local repository. `tasks/PUBLICATION.md` records what was published, from which baseline, and what needs republishing.

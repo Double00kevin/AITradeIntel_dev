@@ -13,13 +13,17 @@ AITradeIntel_dev is an AI-assisted trading intelligence operation for one owner 
 
 **Out of scope:** this project is not a trading platform, an automated execution system or a signal generator. Agents explain, educate and research. They never decide or place trades.
 
-## 2. Authoritative repository
+## 2. Repository locations
 
-- **Authoritative copy (local):** `C:\Users\doubl\Projects\AITradeIntel_dev`
-- **Future cloud reference copy:** Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev. It is not synchronized yet. Do not publish or sync to it without the owner's approval.
-- This repository has no Git remote. Do not create one or push without the owner's approval.
+| Role | Location | What it is |
+|---|---|---|
+| **Authoritative repository** | `C:\Users\doubl\Projects\AITradeIntel_dev` (local) | The source of truth. All edits happen here. |
+| **Private version-controlled backup** | `https://github.com/Double00kevin/AITradeIntel_dev` (private; Git remote `origin`) | A mirror of the local Git history. It is not edited directly. |
+| **Published reference copies** | Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev | Read-only copies for agents that can only reach Drive. The owner publishes them manually. |
 
-If a copy elsewhere (chat attachments, Downloads, Drive) disagrees with this repository, this repository wins.
+- If any copy disagrees with the local repository, the local repository wins. Drive copies can lag behind; `tasks/PUBLICATION.md` records what was last published and what needs republishing.
+- **GitHub rules:** push committed work to `origin` only. Never force-push, rewrite published history or change the repository's visibility.
+- **Drive rules:** publication is manual and done by the owner. There is no automatic sync. Do not set one up, and do not modify Drive without an owner-approved assignment.
 
 ## 3. Knowledge retrieval and version rules
 
@@ -61,5 +65,6 @@ Do not generalize an empirical finding beyond its stated instrument and period. 
 - **Assignments** have IDs: D (deliverable/research), V (validation), T (test), P (plan/architecture) and I (implementation). Their status is tracked in `tasks/STATUS.md`.
 - **Decisions** are recorded in `decisions/DECISIONS.md`.
 - **Operational test results** are in `tasks/results/`.
+- **Drive publication history** is tracked in `tasks/PUBLICATION.md`.
 - **Analytical skills** will go in `skills/` (that is assignment I-003, which is pending).
 - Work on one assignment at a time. When it is complete, report the result and stop.
