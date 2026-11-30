@@ -17,6 +17,7 @@ Decisions that shape this project. Each entry records the decision, who made it 
 - **Decided by:** owner
 - **Decision:** P-001, the initial architecture, is approved.
 - **Note:** The P-001 document is not in this repository, so its contents are not recorded here and were not reconstructed.
+- **Recovery (2026-11-29):** the original architecture message was recovered from `AITradeIntel_dev Part01` and preserved in `tasks/P-001-source.txt`, with provenance and current implementation limits in `tasks/P-001.md`. It assigns ChatGPT planning, coordination and interactive education; Claude Code native desktop delegation; Alfred scheduled intelligence; and the other agents their initial research/engineering roles. These responsibilities are not permanent assignments. The preceding discussion explicitly stated that no permanent lead AI had been selected. The earlier missing-document note describes the state before this recovery.
 
 ## DEC-004: Shared, vendor-neutral agent instructions
 - **Date:** 2026-11-29 · **Decided by:** owner (I-001 brief)

@@ -58,3 +58,4 @@ These files have never been published. Publishing them is optional and up to the
 - `tasks/PUBLICATION.md` (this file)
 - `decisions/DECISIONS.md`
 - `tasks/T-001.md` (pilot instructions and owner-relayed schedule inspection)
+- `tasks/P-001.md` and `tasks/P-001-source.txt` (architecture recovery and preserved rendered source)

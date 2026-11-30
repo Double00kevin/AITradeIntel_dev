@@ -1,0 +1,299 @@
+P-001 — AITradeIntel_dev architecture
+
+We've reached the point where we can design around demonstrated capabilities instead of hypothetical ones. I want to keep this considerably simpler than our previous TradeDesk projects.
+
+We are building an AI-assisted trading operation, not another trading platform.
+
+1. Proposed architecture
+You
+Trader · Project owner · Decision maker
+ChatGPT
+Planning, coordination and interactive education
+
+Persistent AI agents
+
+Alfred
+
+Scheduled intelligence
+
+Duet
+
+Research and ongoing assignments
+
+Grok Bot
+
+Independent analysis and research
+
+Desktop AI agents
+
+Claude Code
+
+Native task delegation
+
+Codex
+
+Engineering and quantitative research
+
+Grok Build
+
+Engineering and alternative analysis
+
+Shared project knowledge
+
+Research · Skills · Decisions · Tasks · Results
+
+Existing data and trading ecosystem
+
+thinkorswim
+
+TradingView
+
+MenthorQ
+
+StocksRocks
+
+Schwab API
+
+moomoo MCP
+
+Proposed architecture. Shared access and individual data connections still require configuration.
+
+These are initial responsibilities, not permanent assignments. Claude Code's ability to delegate to Codex and Grok Build is already demonstrated. We don't need to develop a custom orchestration engine.
+
+2. Our shared knowledge repository
+
+I recommend using our existing local project folder as the authoritative source, with Google Drive as a potential way of distributing selected knowledge to the cloud-based agents.
+
+The initial structure should be this simple:
+
+AITradeIntel_dev/
+
+AGENTS.md
+
+Universal project instructions
+
+CLAUDE.md
+
+Claude-specific entry point
+
+README.md
+
+Project purpose and current status
+
+research/
+
+D-001 through D-004 and supporting material
+
+knowledge/
+
+Corrected 12-document market knowledge library
+
+skills/
+
+Reusable AI analytical procedures
+
+tasks/
+
+Assignments, status and results
+
+decisions/
+
+Approved project decisions
+
+No database, custom web interface, Docker containers or additional server required for the initial implementation.
+
+3. How we will actually use it
+
+Workflow
+
+	
+
+Initial approach
+
+
+
+
+Pre-market intelligence
+
+	
+
+Alfred's scheduled briefings
+
+
+
+
+Live market explanations
+
+	
+
+On-demand AI analysis using accessible market data
+
+
+
+
+Daily education
+
+	
+
+D-003 curriculum, interactive lessons and real market examples
+
+
+
+
+Quantitative research
+
+	
+
+Claude Code, Codex and Grok Build using authorized historical data
+
+We will not invoke three AIs for every question. One capable AI should handle routine assignments. Delegation is reserved for complex research, engineering or problems that genuinely benefit from independent perspectives.
+
+4. Resource utilization
+
+Resource
+
+	
+
+Initial purpose
+
+
+
+
+ChatGPT Pro
+
+	
+
+Coordination, education, analysis
+
+
+
+
+Claude Ultra
+
+	
+
+Research, engineering, delegation
+
+
+
+
+SuperGrok
+
+	
+
+Alternative intelligence and research
+
+
+
+
+Duet promotional credits
+
+	
+
+Substantial research assignments
+
+
+
+
+Included API credits
+
+	
+
+Programmatic workflows where native subscription access is insufficient
+
+No additional subscriptions or paid infrastructure proposed.
+
+5. What remains unresolved
+
+Risk
+
+	
+
+Significance
+
+
+
+
+Consistent shared knowledge access across cloud and desktop agents
+
+	
+
+High
+
+
+
+
+Historical market data storage permissions
+
+	
+
+High for quantitative research
+
+
+
+
+Unattended cross-AI delegation
+
+	
+
+Medium
+
+
+
+
+Unintended API billing fallback
+
+	
+
+Medium
+
+
+
+
+Official Schwab MCP availability
+
+	
+
+Nonblocking
+
+These are implementation considerations, not excuses for another round of comprehensive research.
+
+6. Implementation sequence
+
+I-001
+
+Establish shared project repository
+
+Organize existing research, instructions and task results.
+
+Proposed next assignment
+
+I-002
+
+Establish cross-agent knowledge access
+
+Connect agents to the common project reference material.
+
+I-003
+
+Create reusable analytical skills
+
+Convert D-003-09's ten frameworks into usable AI skills.
+
+I-004
+
+Operational trading workflows
+
+Deploy and refine briefings, live explanations and education.
+
+I-005
+
+First quantitative research experiment
+
+Run one bounded historical study using authorized data.
+
+Alfred's briefing tomorrow can proceed independently of all this.
+
+My recommendation is to approve this as our initial architecture and begin I-001. The folder structure, agent responsibilities and local-first repository are my proposed decisions, not configurations I've already made.
+
+We can evolve the system as we discover actual limitations. No need to engineer solutions to problems we haven't encountered.
