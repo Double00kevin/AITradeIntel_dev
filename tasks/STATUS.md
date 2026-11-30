@@ -1,6 +1,6 @@
 # Assignment status
 
-Last updated: 2026-11-30 (T-001 delivered; qualified review recorded).
+Last updated: 2026-11-30 (Alfred interactive knowledge-access check passed; I-002 complete).
 
 | ID | Assignment | Status | Record in this repository |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Last updated: 2026-11-30 (T-001 delivered; qualified review recorded).
 | T-002 | Cross-AI delegation test | **Passed**; native Codex and Grok Build delegation demonstrated | `tasks/results/T-002 Cross-AI Delegation Report.md` |
 | P-001 | Initial architecture | **Approved; original text recovered**. Full operating workflows remain pending | `tasks/P-001.md`; rendered source text in `tasks/P-001-source.txt` |
 | I-001 | Establish the authoritative project repository | **PASS** | `tasks/I-001.md`; baseline commit `481d7e7` |
-| I-002 | Cross-agent knowledge access | **In progress**. Pending Alfred access after T-001; Publication 2 complete | See the I-002 breakdown below; `tasks/PUBLICATION.md` |
+| I-002 | Cross-agent knowledge access | **Complete for the recorded access/publication scope**. Alfred interactive retrieval PASS; Publication 2 complete. Existing evidence limitations retained | See breakdown below; `tasks/results/I-002-Alfred-knowledge-access.md`; `tasks/PUBLICATION.md` |
 | I-003 | Analytical skills | Pending | — |
 | I-004 | Operational workflows | Pending | — |
 | I-005 | Initial quantitative research | Pending | — |
@@ -25,7 +25,8 @@ Last updated: 2026-11-30 (T-001 delivered; qualified review recorded).
 - T-001's briefing and source links were supplied by the owner, who confirmed one delivery. The focused review is recorded in `tasks/results/T-001-review.md` with a PARTIAL result. Timing, exact price/session verification and a calendar-estimate discrepancy remain unresolved. The saved instructions and historical reported schedule remain in `tasks/T-001.md`.
 - P-001's original text has been recovered. ChatGPT handles planning and coordination in the approved plan; Claude Code handles native desktop delegation. No permanent lead AI was selected, and a unified automatic workflow across all assistants is not implemented. See `tasks/P-001.md`.
 - Work available now: prepare the first scoped I-003 analytical-skill assignment from an existing framework, as proposed in P-001's recovery record. I-003, I-004 and I-005 have not started. Do not invoke every AI for routine questions or repeat T-002 without a specific unresolved need.
-- Next proposed assignment: complete Alfred's deferred read-only knowledge-access check before closing I-002. T-001's qualified review is complete; a public-source briefing does not demonstrate project knowledge access. No recurring schedule or further assignment was started by this review.
+- Alfred passed the separate read-only retrieval check: three section-specific answers and the AGENTS.md rules matched the authoritative local files, with the expected Drive IDs. See `tasks/results/I-002-Alfred-knowledge-access.md`. I-002 is complete for its recorded scope; this does not verify future scheduled-run access or full automatic coordination.
+- Next proposed assignment: the first scoped I-003 analytical skill from an existing framework. No recurring schedule or additional assignment was started by the I-002 closeout.
 
 For a new chat, use the restart checklist in README.md. No earlier chat should be treated as complete project memory.
 
@@ -39,11 +40,10 @@ For a new chat, use the restart checklist in README.md. No earlier chat should b
 | I-002D | Grok Bot | Google Drive | **PASS** |
 | Check | ChatGPT | Google Drive | **Verified** |
 | Check | Claude Code | Local repository | **Verified** |
-| Deferred | Alfred | To be determined | **Pending; ready for a separate assignment** following T-001's qualified review |
+| Check | Alfred | Existing read-only Google Drive access | **PASS (2026-11-30), interactive retrieval**. AGENTS.md plus D-003-00/07/11 section checks matched local sources; twelve listed, three knowledge files read. See `tasks/results/I-002-Alfred-knowledge-access.md` |
 | I-002E | Claude Code | Private GitHub backup and documentation | **PASS**. Commit `159c792`; subsequent Drive republication and verification recorded as Publication 2 |
 
-Remaining for I-002:
-- Alfred knowledge access; T-001's qualified review is now recorded, but does not verify that access.
+Remaining for I-002: none within the recorded access/publication scope. Scheduled-run persistence, the other nine knowledge files' content access and cloud byte integrity were not established by Alfred's bounded interactive check.
 
 Publication 2 is complete: AGENTS.md, README.md and tasks/STATUS.md were republished from commit `159c792ffb6de50a6d05f00c00f19d399d633bbc`, preserving the existing Drive file IDs. Raw readback matched the source bytes and SHA-256 hashes. Of those three reference files, this later documentation closeout changes local README.md and tasks/STATUS.md; Drive retains the recorded Publication 2 snapshot. No further Drive changes are included in this closeout.
 
