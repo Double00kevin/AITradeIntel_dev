@@ -29,6 +29,7 @@ AITradeIntel_dev/
 │       └── D-003-superseded-originals/   ARCHIVED, NOT AUTHORITATIVE
 ├── skills/              Ten analytical skills and shared conventions (I-003)
 ├── scripts/             Local checks, including reference-publication freshness
+├── workflows/           Briefing, explanation and education operating guide (I-004)
 ├── tasks/
 │   ├── STATUS.md        Assignment status, limitations, research gaps
 │   ├── PUBLICATION.md   Google Drive publication log and republication list
@@ -50,7 +51,8 @@ AITradeIntel_dev/
 - I-002 (cross-agent knowledge access): **complete for the recorded access/publication scope**. Earlier checks retain their recorded provenance. Alfred passed a directly observed [interactive retrieval check](tasks/results/I-002-Alfred-knowledge-access.md): AGENTS.md and three knowledge documents matched local sources. Future scheduled-run access and full automatic coordination remain unverified.
 - Publication 2 established the earlier reference snapshot. Current README/STATUS publication versions, dates and readback hashes are recorded in [tasks/PUBLICATION.md](tasks/PUBLICATION.md) and [tasks/reference-publication.json](tasks/reference-publication.json). AGENTS.md and the knowledge files are unchanged by the current reference refresh.
 - The repository is backed up to a private GitHub repository (I-002E).
-- I-003 (analytical skills): **complete for repository conversion**. [All ten skills](skills/README.md) implement D-003-09 F1–F10 with common evidence rules. All ten passed structural validation; twelve offline same-agent exercises cover their main boundaries. Live-market/independent-agent performance, app-native discovery and cloud deployment remain untested/unimplemented. See [tasks/I-003.md](tasks/I-003.md).
+- I-003 (analytical skills): **complete for repository conversion**. [All ten skills](skills/README.md) implement D-003-09 F1–F10 with common evidence rules. All ten passed structural validation; twelve offline same-agent exercises cover their main boundaries. I-004 records subsequent deployment and assistant checks separately. See [tasks/I-003.md](tasks/I-003.md).
+- I-004 (operational deployment): **PARTIAL**. Ten project adapters per native skill directory and the [operating guide](workflows/OPERATIONS.md) are installed locally. The cloud adapter below uses existing Drive knowledge. Fresh Codex, Alfred and the existing ChatGPT project conversation passed bounded offline behavioral checks; cloud retrieval is assistant-reported, with no exposed provider tool trace. Codex and Claude Code reported all ten native catalog entries. Claude's required-reference compliance and Grok Build's discovery/workflow results remain partial. Exact results and remaining Duet/Grok Bot destination requirements are in STATUS.md and [the result record](tasks/results/I-004-workflow-validation.md). No live-market, scheduled-run or permanent cross-chat deployment is established.
 - T-001, the Alfred pre-market pilot, was delivered once according to the owner. Its [focused review](tasks/results/T-001-review.md) is complete with a **PARTIAL** result: several facts and the requested structure check out; exact timing, full price/session verification and a calendar-estimate discrepancy remain unresolved. [tasks/T-001.md](tasks/T-001.md) preserves the instructions and historical schedule report.
 
 `tasks/STATUS.md` has the full status table.
@@ -62,7 +64,7 @@ AITradeIntel_dev/
 3. For market knowledge, start with [knowledge/D-003-00-executive-summary.md](knowledge/D-003-00-executive-summary.md). Then check gaps and conflicts in [knowledge/D-003-11-source-index-and-research-gaps.md](knowledge/D-003-11-source-index-and-research-gaps.md).
 4. For data-source questions, read [research/D-002-market-data-discovery.md](research/D-002-market-data-discovery.md). For agent-orchestration questions, read [research/D-001-multi-ai-orchestration.md](research/D-001-multi-ai-orchestration.md).
 5. Use only `knowledge/` as current knowledge. Never quote files from `research/archive/` as current.
-6. For an analytical request, read [skills/README.md](skills/README.md), select the closest procedure and apply it while answering the owner's normal question. The owner need not name a file or framework ID. This is an assistant workflow using repository files; app-native discovery/global installation and publication of the skill files to Drive are not claimed.
+6. For an analytical request, read [skills/README.md](skills/README.md) and [workflows/OPERATIONS.md](workflows/OPERATIONS.md), select the closest procedure and apply it while answering the owner's normal question. The owner need not name a file or framework ID. Project adapters under .agents/skills and .claude/skills reference the canonical files; runtime discovery evidence is recorded per assistant. Cloud assistants use the adapter below. There is no global installation or automatic cross-chat routing.
 
 ## Resume in a new chat
 

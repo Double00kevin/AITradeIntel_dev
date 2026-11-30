@@ -15,6 +15,7 @@ Use the fewest relevant skills in one assistant. Following a cross-reference is 
 - Use first-reported information for contemporaneous explanations. Mark revisions and information available only afterward. Define criteria before classifying; disclose retrospective analysis instead of pretending it was specified in advance.
 - Missing data means a narrower conclusion, not a fabricated substitute or a long access hunt. Describe unknowns and what observation would resolve them. A hypothetical fixture stays explicitly hypothetical.
 - A curriculum calendar or historical worked example is not a freshly verified source for today's event schedule or market figures. In offline checks omit current calendar/quote values, keep those fields unverified, and use clearly hypothetical numeric teaching examples. Do not promote an unopened reference or a knowledge-file quotation into primary verification.
+- For release arithmetic, calculate the headline first-print-minus-matching-consensus difference separately from prior-period revisions and composition. Revisions can change interpretation without changing that arithmetic; a net/revision-adjusted measure must be named explicitly. A nowcast is a separate model estimate, not evidence of market pricing. An earlier confirmed announcement makes a trigger possible; its timestamp alone does not establish causation.
 
 ## Output and stopping rule
 
