@@ -1,6 +1,6 @@
 # Assignment status
 
-Last updated: 2026-11-30 (I-004 complete after genuine Duet follow-up; bounded scope and evidence limits retained).
+Last updated: 2026-11-30 (I-005 bounded NQ study complete through the existing SchwabGateway; original scope and evidence limits retained).
 
 | ID | Assignment | Status | Record in this repository |
 |---|---|---|---|
@@ -16,9 +16,15 @@ Last updated: 2026-11-30 (I-004 complete after genuine Duet follow-up; bounded s
 | I-002 | Cross-agent knowledge access | **Complete for the recorded access/publication scope**. Alfred interactive retrieval PASS; Publication 2 complete. Existing evidence limitations retained | See breakdown below; `tasks/results/I-002-Alfred-knowledge-access.md`; `tasks/PUBLICATION.md` |
 | I-003 | Analytical skills | **Complete for repository conversion — PASS**. Ten F1–F10 skills, shared conventions, structural validation and twelve offline same-agent exercises. Live/independent-agent performance and cloud deployment are not established | `tasks/I-003.md`; `skills/README.md`; `tasks/results/I-003-economic-release-validation.md`; `tasks/results/I-003-suite-validation.md` |
 | I-004 | Operational workflows | **PASS / COMPLETE for approved deployment and bounded offline validation**. Genuine Duet confirmation closes the last required-read gap; seven assistant outcomes recorded with their evidence limits | `tasks/I-004.md`; `workflows/OPERATIONS.md`; `tasks/results/I-004-workflow-validation.md` |
-| I-005 | Initial quantitative research | Pending | — |
+| I-005 | Initial quantitative research | **Complete for one bounded historical pilot**. H6-11 NQ adaptation; 26 usable dates, negative slope; no established trading edge or full multi-year replication | `tasks/I-005.md`; `tasks/results/I-005-study.md`; `tasks/results/I-005-metrics.json`; `scripts/Run-I005.py` |
 
 ## Current checkpoint and next action
+
+- **Authoritative continuation:** I-005 was owner-authorized and its real-data pilot is now complete. Do not restart I-004, ask the owner to restate the architecture or treat all data access as unconfigured. The exact study and route are below and in `tasks/I-005.md`. Finish/verify the two-reference publication closeout using the ledger/manifest; the publication gate, not a planning message, establishes local reference equality with recorded readback. No second study or next assignment is authorized by this closeout.
+- **Actual first study:** existing market-only SchwabGateway, dated `/NQZ26`, one-minute bars in memory, fixed targets October 19–November 27. Returned coverage begins October 20 at 08:35 CT; missing October 19/20, closed November 26 and early-close November 27 are explicitly excluded. Twenty-six complete cash-aligned sessions remain, October 21–November 25. Predictor is log(previous cash close → 09:00 CT); target is log(14:30 → 15:00 CT), retaining overnight in the predictor. Cash-calendar/DST and exact contract checks passed. The primary NYSE calendar replaced a failed historical Schwab-hours request without changing dates/model; that amendment is recorded before the successful computation.
+- **Bounded empirical result:** beta -0.0601466; approximate HAC-five-lag normal 95% interval [-0.0997049, -0.0205882]; R-squared 0.157932; fixed training/holdout 18/8 dates, holdout MSE 0.0000109363 versus training-mean baseline 0.0000135043 (19.0% reduction). The negative slope does not support positive momentum in this sample. Twenty-six dates and an eight-date holdout do not establish a durable reversal effect, profitability or 2019+ replication. Twelve synthetic calculation/input checks passed; source prices and bar conventions were not independently tick/exchange-verified. Only aggregate metrics, dates, exclusions and response checksums were retained.
+- **Working data access and conflict fix:** gateway `C:\Users\doubl\Projects\SchwabGateway`, market-only adapter `src\mcp.mjs`, existing localhost service 18740. Use supported health/history/hours tools without an account profile or credential-file access. In I-005, ownership-conflict coincided with two inline Codex JavaScript workers and cleared on resetting this chat's JavaScript session; streaming/auth returned OK without a restart or guard/configuration change. Browser publication requires a session reset and final gateway-health check so that conflict is not left behind. Do not disable the guard or stop other applications.
+- **Data-source correction:** the owner corrected moomoo's futures premise and its current regional authority table lists futures unavailable for Moomoo US. D-002's reported cloud-MCP measurement does not establish US account entitlement. Conversely its third-party/unverified claim that Schwab has no futures history is superseded operationally by the directly observed `/NQZ26` response and successful bounded study. Do not rewrite original research to hide this; use I-005's current evidence. No licensed raw-bar archive, new source, paid API, connection, account read or trade was added.
 
 - The project purpose and boundaries remain in AGENTS.md §1; this is a research, explanation and education operation, with no trade execution or untested claims of an edge.
 - Publication 2 is the historical baseline. Subsequent README/STATUS publication evidence is recorded in `tasks/PUBLICATION.md` and `tasks/reference-publication.json`; do not infer the latest reference version from the old Publication 2 commit.
@@ -37,7 +43,7 @@ Last updated: 2026-11-30 (I-004 complete after genuine Duet follow-up; bounded s
 - **Revisions clarification:** D-003-09 F1 step2's revisions wording concerns the broader information surprise of a release. Headline first print minus matching consensus remains separate arithmetic; prior-period revisions are reported separately. A named revision-adjusted metric needs its own definition/benchmark. The README/shared conventions clarify this without changing original knowledge documents.
 - **Required-reading guard:** project adapters explicitly name the four entry files, require the selected canonical procedure's knowledge sections, and distinguish required curriculum Read from optional Stretch. README carries the same cloud safeguard and a direct link to L0.2's required macro section. Missing retrieval stays PARTIAL; listing/citing is insufficient.
 - **I-004 closeout:** the genuine Duet confirmation has been checked against 01 A1.1, 09 §0.3 rule2 and L0.2. No further reply or conversation link is needed. The conditional publication hold is satisfied; final README/STATUS receipts belong in PUBLICATION.md and reference-publication.json with the local gate passing against verified readback.
-- **Current handoff:** I-004 is complete within its approved deployment/offline-check scope. I-005 is the next planned assignment, remains pending and has not started. Live-market performance, future scheduled retrieval, persistent cross-chat state and independent behavior of all ten procedures remain unverified broader limits. No new schedule, connection, account, paid API use or automatic orchestration was introduced; approved project trust is recorded in DEC-009.
+- **Current handoff:** I-004 is complete within its approved deployment/offline-check scope; I-005's first real-data pilot is also complete within the bounded scope above. A longer study would need a separately approved sample with verified coverage; it has not been started. Live analytical performance, future scheduled retrieval, persistent cross-chat state and independent behavior of all ten procedures remain unverified broader limits. No new schedule, connection, account, paid API use or automatic orchestration was introduced; approved project trust is recorded in DEC-009. Publication receipts stay outside README/STATUS so recording them does not make references stale again.
 
 For a new chat, use the restart checklist in README.md. No earlier chat should be treated as complete project memory.
 
@@ -81,11 +87,15 @@ This section only records limitations already documented in the deliverables. No
 - There is no licensed source of historical consensus.
 - Nothing was tested on the owner's PC (SchwabGateway, OpenD, thinkorswim).
 
+**I-005 operational update:** D-002's preceding limits describe its original research date, not current access. The existing SchwabGateway has now been tested locally and returned dated NQ minute history for the bounded study. OpenD/thinkorswim were not validated by this run. Moomoo US futures access is not assumed. The original data-use/archive unknowns do not authorize a stored dataset; I-005 kept bars in memory and retained aggregate results only.
+
 **D-003: knowledge base** (see D-003-11 §3 "Open conflicts", U1–U14, and §5 "Research gaps")
 - No historical reaction was checked against minute-level ES or NQ data, so intraday sequences are UNVERIFIED.
 - No archived consensus or market-implied expectations were retrieved.
 - Several primary documents remain unread: NYSE Rule 7.12, CME Rules 358/359, seven inverse ETF prospectuses.
 - About 90 research hypotheses exist; none has been tested.
+
+**I-005 research update:** the preceding statement describes D-003's original state. H6-11 now has one limited NQ pilot recorded separately; its negative recent-sample result is not a validated edge or a full replication. Other hypotheses remain untested.
 - D-003-11 §5.4 lists a recommended verification pass. It has not been started.
 
 **T-002: delegation** (see the report's "Limitations, failures and manual interventions")

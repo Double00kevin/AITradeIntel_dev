@@ -44,8 +44,18 @@ No charges, trade execution, new credentials/connections, broad account access, 
 
 ## Closeout and recovery
 
+Continue an already authorized assignment from STATUS and its assignment/result records. Read only relevant settled decisions; do not repeatedly ask the owner to restate the plan, choose a source already selected, or approve ordinary in-scope steps. A new-chat restart is source retrieval, not permission to reopen settled decisions. A real access, safety or scope problem must name the actual failing route and evidence.
+
 Update the result/status records, finalize the published references, commit the source and refresh the existing Drive README/STATUS under DEC-008. Verify raw byte equality, SHA-256, IDs, names, format, parent and permissions; record receipts outside the references. Run scripts/Test-ReferencePublication.ps1 and back up the committed closeout to origin. An unresolved access/discovery/run failure remains explicit; do not claim all assistants deployed or workflows passed if only files were installed.
 
 Rollback is removal of only this assignment's generated project adapters and restoration of the recorded prior reference versions/source commits. No user authentication, global settings, original knowledge or prior results need alteration.
 
 DEC-009 separately records Kevin's approved Grok trust for this project and one read-only check. That native vendor trust persists outside Git; restoring repository files does not revoke it. If Kevin requests revocation, use the vendor's supported trust controls for this folder, without disabling trust globally or editing its private store directly.
+
+## Quantitative research: existing data route
+
+Use `C:\Users\doubl\Projects\SchwabGateway\src\mcp.mjs` in its default market-only profile for authorized local market reads. I-005 directly demonstrated `/NQZ26` minute history; do not repeat D-002's untested no-futures-history claim as a current limit. Moomoo US futures access must not be assumed from a reported cloud-MCP measurement. Check this study's recorded actual coverage before promising a long sample. Account profiles, credentials files and account tools are outside analytical-study scope.
+
+The supported gateway health tool distinguishes authentication from safety/ownership and freshness. In I-005, inline Codex JavaScript workers caused ownership-conflict; resetting this chat's own JavaScript session restored access without weakening the guard. Use named calculation scripts, not persistent inline Node workers, during gateway reads. After browser-based publication, reset this chat's JavaScript session and confirm gateway health; do not kill other applications or change the guard. If that does not restore access, name the actual blocker and stop dependent reads.
+
+Record the hypothesis, fixed dates/contract, calendar, bar convention, exclusions, model, holdout and limits before a study. Preserve failed attempts and method amendments. Keep raw bars in memory unless retention is specifically permitted and assigned; save only approved aggregate results and provenance. Missing coverage or an unsupported hypothesis is an acceptable result, not a reason to change the test after seeing outcomes. Use the I-005 specification and results as the concrete example; it does not authorize a second experiment.
