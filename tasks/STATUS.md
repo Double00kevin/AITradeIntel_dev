@@ -1,6 +1,6 @@
 # Assignment status
 
-Last updated: 2026-11-30 (I-002 complete; required reference-publication closeout added).
+Last updated: 2026-11-30 (first I-003 analytical skill implemented and validated within its offline scope).
 
 | ID | Assignment | Status | Record in this repository |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Last updated: 2026-11-30 (I-002 complete; required reference-publication closeou
 | P-001 | Initial architecture | **Approved; original text recovered**. Full operating workflows remain pending | `tasks/P-001.md`; rendered source text in `tasks/P-001-source.txt` |
 | I-001 | Establish the authoritative project repository | **PASS** | `tasks/I-001.md`; baseline commit `481d7e7` |
 | I-002 | Cross-agent knowledge access | **Complete for the recorded access/publication scope**. Alfred interactive retrieval PASS; Publication 2 complete. Existing evidence limitations retained | See breakdown below; `tasks/results/I-002-Alfred-knowledge-access.md`; `tasks/PUBLICATION.md` |
-| I-003 | Analytical skills | Pending | — |
+| I-003 | Analytical skills | **In progress; first increment PASS**: F1 economic release interpretation implemented, structurally validated and exercised on three synthetic cases. Live/independent-agent performance untested; F2–F10 not implemented | `tasks/I-003.md`; `skills/economic-release-interpretation/SKILL.md`; `tasks/results/I-003-economic-release-validation.md` |
 | I-004 | Operational workflows | Pending | — |
 | I-005 | Initial quantitative research | Pending | — |
 
@@ -24,9 +24,10 @@ Last updated: 2026-11-30 (I-002 complete; required reference-publication closeou
 - Publication 2 is the historical baseline. Subsequent README/STATUS publication evidence is recorded in `tasks/PUBLICATION.md` and `tasks/reference-publication.json`; do not infer the latest reference version from the old Publication 2 commit.
 - T-001's briefing and source links were supplied by the owner, who confirmed one delivery. The focused review is recorded in `tasks/results/T-001-review.md` with a PARTIAL result. Timing, exact price/session verification and a calendar-estimate discrepancy remain unresolved. The saved instructions and historical reported schedule remain in `tasks/T-001.md`.
 - P-001's original text has been recovered. ChatGPT handles planning and coordination in the approved plan; Claude Code handles native desktop delegation. No permanent lead AI was selected, and a unified automatic workflow across all assistants is not implemented. See `tasks/P-001.md`.
-- Work available now: prepare the first scoped I-003 analytical-skill assignment from an existing framework, as proposed in P-001's recovery record. I-003, I-004 and I-005 have not started. Do not invoke every AI for routine questions or repeat T-002 without a specific unresolved need.
+- First I-003 increment: the repository skill `skills/economic-release-interpretation/SKILL.md` implements D-003-09 §0/F1. It separates first prints, sourced forecast vintages, components, revisions, observed market behavior and unknowns. The structural validator and three offline synthetic exercises passed; these are not a live-data test, independent evaluation or trading-edge evidence. F2–F10 and I-004/I-005 remain unimplemented.
 - Alfred passed the separate read-only retrieval check: three section-specific answers and the AGENTS.md rules matched the authoritative local files, with the expected Drive IDs. See `tasks/results/I-002-Alfred-knowledge-access.md`. I-002 is complete for its recorded scope; this does not verify future scheduled-run access or full automatic coordination.
-- Next proposed assignment: the first scoped I-003 analytical skill from an existing framework. No recurring schedule or additional assignment was started by the I-002 closeout.
+- Use the first skill with a repository-capable assistant by asking: "Read and apply skills/economic-release-interpretation/SKILL.md to explain [release and date]." Provide a release link if available; missing forecasts or prices must yield a partial answer rather than invented data. This skill file has not been installed globally or published to Drive. Drive-only assistants still have D-003-09 F1, not automatic access to this new file.
+- Next proposed assignment: one real release interpretation using the first skill and already-authorized sources, with actual retrieval and output limitations recorded. It was not started as part of this build. Do not expand to every AI or the other nine skills without an approved assignment.
 
 For a new chat, use the restart checklist in README.md. No earlier chat should be treated as complete project memory.
 

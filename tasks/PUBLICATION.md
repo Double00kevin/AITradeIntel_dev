@@ -62,6 +62,7 @@ These files have never been published. Publishing them is optional and up to the
 - `tasks/results/I-002-Alfred-knowledge-access.md` (2026-11-30 interactive retrieval result)
 - `tasks/P-001.md` and `tasks/P-001-source.txt` (architecture recovery and preserved rendered source)
 - `tasks/reference-publication.json` and `scripts/Test-ReferencePublication.ps1` (local verification record and closeout check)
+- `tasks/I-003.md`, `tasks/results/I-003-economic-release-validation.md` and `skills/` (first skill and its local validation; no new Drive skill file is authorized by reference closeout)
 
 ## Publication 3: current README and STATUS; closeout gap prevention
 
