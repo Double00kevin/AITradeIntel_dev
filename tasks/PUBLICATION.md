@@ -62,3 +62,23 @@ These files have never been published. Publishing them is optional and up to the
 - `tasks/results/I-002-Alfred-knowledge-access.md` (2026-11-30 interactive retrieval result)
 - `tasks/P-001.md` and `tasks/P-001-source.txt` (architecture recovery and preserved rendered source)
 - `tasks/reference-publication.json` and `scripts/Test-ReferencePublication.ps1` (local verification record and closeout check)
+
+## Publication 3: current README and STATUS; closeout gap prevention
+
+- **Result:** PASS for both existing files. Local and Drive reference content is current at this closeout.
+- **Authorization:** owner explicitly requested replacing the existing README.md and STATUS.md, verifying them, and preventing the publication gap before proceeding. DEC-008 records the narrow future closeout rule.
+- **Source commit:** `9c7de0f9e924835a8939655ee4059a52ec6d4276` in the authoritative local repository; the exact files were committed before upload. Recording the receipts afterward changes only this ledger and its local manifest, leaving the published files equal to their source blobs.
+- **Publication date:** 2026-11-30; last upload completed at 10:32:57.888 AM CST (America/Chicago), equivalent to `2026-11-30T16:32:57.888Z`.
+- **Verification recorded at:** `2026-11-30T16:34:17Z`.
+- **Method:** signed-in Chrome, each existing file's File information > Manage versions > Upload new version control. No duplicates or native-document conversion.
+
+| Local source | Preserved Drive ID | Source/readback bytes | SHA-256 of both source and raw Drive download | Drive modified UTC |
+|---|---|---|---|---|
+| README.md | `1PwPYdXBRWiiXP5evNBguPRalbTIr-uXp` | 8,438 | AF21363F7745B4FC1DF6EFF21C32F17332148C372A54FB0248EBBA590BB44CD9 | 2026-11-30T16:31:46.613Z |
+| tasks/STATUS.md | `1NdX4bzaqscTLqlukchaDhOi8Cqa97kvj` | 9,225 | 287199D9F90D6C2ED8F8AC2C6374DC03237EAD8207311B2C32AA5A7AC935ACD9 | 2026-11-30T16:32:57.888Z |
+
+- **Independent readback:** the Drive connector returned authenticated raw-file references after each browser upload. Their bytes were downloaded to temporary files and compared directly with the committed local sources using byte equality and SHA-256. Both matched exactly. The download transport was assumed to preserve raw bytes; no native export was used.
+- **Metadata:** IDs, titles, `text/markdown` MIME types, creation times, parent `1C4t7iP3A7ARvbZav1re2F15qY-vJqZVH` and owner-only permission lists match before/after. The folder has the same four entries, with exactly one README.md and one STATUS.md.
+- **Scope:** only these two Drive files were written. AGENTS.md and the knowledge folder retain their listing metadata; knowledge contents were not downloaded, rehashed or changed. Local research, knowledge and AGENTS.md are unchanged. No sharing, connection, subscription or schedule changes.
+- **Gap prevention:** the required closeout instructions are included in both published references. A read-only local hash check failed with exit 1 against Publication 2 before upload, correctly naming both stale references. Its manifest now records Publication 3's verified readback; agents must rerun the check before closeout and explicitly report pending publication on failure. The check does not contact Drive or replace live readback verification after an upload.
+- **Version boundaries:** AGENTS.md remains at Publication 2 and still equals the unchanged local file. The optional result/decision/publication records listed above remain local/private-backup records; no new Drive files were created. README/STATUS contain the current operational checkpoint for Drive-only readers. Earlier pilot and knowledge-integrity limitations remain in force.
