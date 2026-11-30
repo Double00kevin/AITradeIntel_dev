@@ -63,6 +63,7 @@ These files have never been published. Publishing them is optional and up to the
 - `tasks/P-001.md` and `tasks/P-001-source.txt` (architecture recovery and preserved rendered source)
 - `tasks/reference-publication.json` and `scripts/Test-ReferencePublication.ps1` (local verification record and closeout check)
 - `tasks/I-003.md`, `tasks/results/I-003-economic-release-validation.md` and `skills/` (first skill and its local validation; no new Drive skill file is authorized by reference closeout)
+- `tasks/results/I-003-suite-validation.md` (remaining nine skills' offline validation; the ten-skill suite remains local/private-backup content)
 
 ## Publication 3: current README and STATUS; closeout gap prevention
 

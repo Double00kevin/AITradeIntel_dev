@@ -9,6 +9,8 @@ Implement D-003-09 F1 for Kevin's research and education operation. Explain the 
 
 ## Project references
 
+Apply the common [analytical conventions](../references/analytical-conventions.md) alongside the F1-specific workflow below. They implement the existing D-003-09 §0 rules; they do not replace the authoritative knowledge source.
+
 Read [AGENTS.md](../../AGENTS.md) and current [STATUS.md](../../tasks/STATUS.md). For knowledge claims, start with [D-003-00](../../knowledge/D-003-00-executive-summary.md), then the relevant conflicts and gaps in [D-003-11](../../knowledge/D-003-11-source-index-and-research-gaps.md) §§3 and 5.1–5.2. Use [D-003-09](../../knowledge/D-003-09-analytical-frameworks.md) §0 for shared timestamp, evidence, source and uncertainty conventions, and F1 for this workflow; do not duplicate the other nine frameworks. Consult [D-003-01](../../knowledge/D-003-01-macroeconomic-catalysts.md) §A1 and the release-specific section when needed. Cite file/section for knowledge claims. Archived versions are not current sources.
 
 The knowledge files describe research at their recorded dates. Verify current schedules, release contents and market observations when used; do not reuse a historical regime snapshot, vendor capability claim or worked example as today's fact. In a deliberately offline exercise, use only the supplied fixture and label its synthetic or unverified provenance.
