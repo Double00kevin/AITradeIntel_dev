@@ -1,6 +1,6 @@
 # Assignment status
 
-Last updated: 2026-11-29 (I-002E).
+Last updated: 2026-11-29 (Publication 2 documentation closeout).
 
 | ID | Assignment | Status | Record in this repository |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Last updated: 2026-11-29 (I-002E).
 | T-002 | Cross-AI delegation test | **Passed**; native Codex and Grok Build delegation demonstrated | `tasks/results/T-002 Cross-AI Delegation Report.md` |
 | P-001 | Initial architecture | **Approved** | No P-001 document on file |
 | I-001 | Establish the authoritative project repository | **PASS** | `tasks/I-001.md`; baseline commit `481d7e7` |
-| I-002 | Cross-agent knowledge access | **In progress**. Pending Alfred access and final publication updates | See the I-002 breakdown below |
+| I-002 | Cross-agent knowledge access | **In progress**. Pending Alfred access after T-001; Publication 2 complete | See the I-002 breakdown below; `tasks/PUBLICATION.md` |
 | I-003 | Analytical skills | Pending | — |
 | I-004 | Operational workflows | Pending | — |
 | I-005 | Initial quantitative research | Pending | — |
@@ -29,11 +29,12 @@ Last updated: 2026-11-29 (I-002E).
 | Check | ChatGPT | Google Drive | **Verified** |
 | Check | Claude Code | Local repository | **Verified** |
 | Deferred | Alfred | To be determined | **Deferred** until T-001 completes |
-| I-002E | Claude Code | Private GitHub backup and documentation | **This assignment** |
+| I-002E | Claude Code | Private GitHub backup and documentation | **PASS**. Commit `159c792`; subsequent Drive republication and verification recorded as Publication 2 |
 
 Remaining for I-002:
 - Alfred knowledge access, after T-001.
-- Final publication updates: republish the changed documents listed in `tasks/PUBLICATION.md` to Google Drive.
+
+Publication 2 is complete: AGENTS.md, README.md and tasks/STATUS.md were republished from commit `159c792ffb6de50a6d05f00c00f19d399d633bbc`, preserving the existing Drive file IDs. Raw readback matched the source bytes and SHA-256 hashes. Of those three reference files, this later documentation closeout changes local README.md and tasks/STATUS.md; Drive retains the recorded Publication 2 snapshot. No further Drive changes are included in this closeout.
 
 The results for I-002A, C and D and the ChatGPT check are as confirmed by the owner. Their run reports are not in this repository.
 
@@ -43,7 +44,7 @@ This section only records limitations already documented in the deliverables. No
 
 **Repository records**
 - The V-001 report, the P-001 architecture document and the T-001 results are not in the repository. Their statuses above come from the owner's I-001 brief.
-- The Google Drive reference copies are published manually and can lag behind the local repository. Their cloud-side byte integrity has not been verified (see `tasks/PUBLICATION.md`).
+- The Google Drive reference copies are published manually and can lag behind the local repository. Publication 2 verified exact bytes and SHA-256 for the three reference files against commit `159c792`; the twelve knowledge copies' cloud-side byte integrity remains unverified. See `tasks/PUBLICATION.md` for publication versions and subsequent local tracking changes.
 
 **D-001: multi-AI orchestration** (see D-001 §9, "Remaining uncertainties")
 - xAI's terms for scripted use of a subscription are UNKNOWN.

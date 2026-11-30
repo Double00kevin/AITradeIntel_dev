@@ -1,7 +1,7 @@
 # Google Drive publication log
 
 - **Drive folder:** Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev (https://drive.google.com/drive/folders/1C4t7iP3A7ARvbZav1re2F15qY-vJqZVH)
-- **Method:** manual upload by the owner. No automatic sync exists (DEC-007).
+- **Method:** manual publication: Publication 1 by the owner; Publication 2 by Codex under explicit owner authorization. No automatic sync exists (DEC-007).
 - **The local repository is authoritative.** If a Drive copy differs from the local file, the local file is correct.
 
 ## Publication 1: I-001 baseline
@@ -9,7 +9,8 @@
 - **Published by:** owner, on 2026-11-29, before I-002C and I-002D.
 - **Source baseline:** I-001 commit `481d7e7dd463d11f59563dfbe4e6310b70dc69e7`. This was the only committed state before I-002E. The owner did not record which local revision was uploaded, so the baseline is inferred.
 - **What was verified:** Duet (I-002C), Grok Bot (I-002D) and ChatGPT read the knowledge through Drive, as the owner confirmed. That shows the files were **accessible**.
-- **What was not verified:** the **byte integrity** of the cloud copies. No hash of a Drive copy has been compared with the local hashes below. Drive may also have converted the files to Google Docs format, in which case the bytes cannot match.
+- **What was not verified at publication time:** the **byte integrity** of the cloud copies or whether Drive had converted them to native Google Docs.
+- **Subsequent verification (2026-11-29, before Publication 2):** raw downloads of AGENTS.md, README.md and STATUS.md matched the three `481d7e7` hashes below exactly. Metadata confirmed `text/markdown` files. This confirmed the baseline bytes for those three files only; the twelve knowledge copies were not downloaded or hashed.
 
 | Published file | Local path | SHA-256 at `481d7e7` |
 |---|---|---|
@@ -29,18 +30,30 @@
 | D-003-10-education-curriculum.md | `knowledge/` | 34997AC07BDAB8FFE1FC84280FAB6C04E8BAA478D961A34715F39008F36D42F5 |
 | D-003-11-source-index-and-research-gaps.md | `knowledge/` | 69EAF9A7E537CC836544690EC3E8A5FC44227DA011527897FC06CAF1A812249F |
 
-## Republication needed (after I-002E)
+## Publication 2: I-002E reference republication
 
-The twelve knowledge documents are unchanged since `481d7e7`, so the Drive copies are still current. These published files changed in I-002E and need republishing:
+- **Result:** PASS for all three files below.
+- **Published by:** Codex, under the owner's explicit authorization to replace exactly these three existing files in place.
+- **Publication date:** 2026-11-29, completed at 6:01:05 PM CST (America/Chicago), equivalent to 2026-11-30T00:01:05.632Z.
+- **Source repository and commit:** `Double00kevin/AITradeIntel_dev`, commit `159c792ffb6de50a6d05f00c00f19d399d633bbc`. Exact committed bytes were retrieved from private GitHub and verified against the returned Git blob hashes before upload.
+- **Method:** Chrome, using each existing file's **File information > Manage versions > Upload new version** control. The connector upload attempts had failed with `403 appNotAuthorizedToFile`; the browser uploads succeeded.
+- **Readback verification:** Codex independently downloaded each current raw file through the Drive connector. Exact byte comparisons and SHA-256 values matched the committed source bytes for all three files. The owner subsequently supplied a separate Claude Code read-only verification report with the same byte counts and hashes.
 
-| File | Why it changed |
-|---|---|
-| AGENTS.md | §2 now describes three locations (local, GitHub backup, Drive copies) and the rules for each; §6 points to this log. |
-| README.md | New "Where the project lives" table, updated status, and this log added to the directory tree. |
-| tasks/STATUS.md | I-001 PASS, I-002 in progress, the I-002 breakdown, and a Drive-integrity limitation. |
+| Local source path | Preserved Drive file ID | Bytes (source and Drive) | SHA-256 (source and raw Drive readback) |
+|---|---|---|---|
+| AGENTS.md | `1AF3yaK2T76_JcDhinVAcjhNGadwzHfLL` | 6,200 | A40602526801A0B162C8FC2DC16CC6701CBDA3F32782CB71101D467CA184635C |
+| README.md | `1PwPYdXBRWiiXP5evNBguPRalbTIr-uXp` | 3,602 | 7EA7E4B534A7DA0E81BAE09600070B45E4B787060CAB0A4FDAC32F6EF79BA47F |
+| tasks/STATUS.md | `1NdX4bzaqscTLqlukchaDhOi8Cqa97kvj` | 4,765 | F096F8EBD9AB90E6518B0E9AEF0B97B6D0169D6C898F159FD14AE03E844CFBCD |
 
-These were never published. Publishing them is optional and up to the owner:
+- **Metadata verification:** the original IDs, titles (`AGENTS.md`, `README.md`, `STATUS.md`), `text/markdown` MIME types, parent folder `1C4t7iP3A7ARvbZav1re2F15qY-vJqZVH` and owner-only permission lists were preserved. The folder retained the same entries, with no duplicates.
+- **Scope and limitations:** only these three files were replaced. The knowledge folder was untouched; its twelve files retained identical listing metadata, but their raw bytes were not rehashed. No sharing changes were made. Publication 2 itself made no local repository edits or Git commits.
+
+## Publication state after documentation closeout
+
+The three Drive reference files remain pinned to the source commit recorded in Publication 2. This later documentation closeout updates local README.md and tasks/STATUS.md; those tracking changes have not been republished. AGENTS.md is unchanged. Any future Drive update needs a separate owner-approved assignment.
+
+The twelve local knowledge documents are unchanged since `481d7e7` and were not republished. Their cloud-side byte integrity remains unverified.
+
+These files have never been published. Publishing them is optional and up to the owner:
 - `tasks/PUBLICATION.md` (this file)
 - `decisions/DECISIONS.md`
-
-After republishing, add a "Publication 2" section with its source commit and the new hashes.

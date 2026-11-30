@@ -43,7 +43,8 @@ AITradeIntel_dev/
 - Cross-AI delegation test T-002 passed.
 - Initial architecture (P-001) approved.
 - I-001 (this repository): **PASS**.
-- I-002 (cross-agent knowledge access): **in progress**. Codex, Claude Code and Grok Build have verified local access; Duet, Grok Bot and ChatGPT have verified Google Drive access. Alfred is deferred until T-001 completes, and final publication updates are still pending.
+- I-002 (cross-agent knowledge access): **in progress**. Codex, Claude Code and Grok Build have verified local access; Duet, Grok Bot and ChatGPT have verified Google Drive access. Alfred's access check remains deferred until T-001 completes.
+- Publication 2 of AGENTS.md, README.md and tasks/STATUS.md is complete, with exact-byte and SHA-256 readback verification against commit `159c792`. Drive retains that snapshot while local tracking documents are updated. See [tasks/PUBLICATION.md](tasks/PUBLICATION.md).
 - The repository is backed up to a private GitHub repository (I-002E).
 - T-001, the Alfred pre-market pilot, is scheduled for 2026-11-30 at 7:00 AM Central. Results are pending.
 
