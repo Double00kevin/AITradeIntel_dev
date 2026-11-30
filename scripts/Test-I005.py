@@ -105,6 +105,18 @@ class StudyChecks(unittest.TestCase):
         with self.assertRaises(ValueError): study.fit_model(rows[:19])
         with self.assertRaises(ValueError): study.fit_model(rows)
 
+    def test_holdout_does_not_retrain_on_test_outcomes(self):
+        dates = [date(2026, 10, 19) + timedelta(days=i) for i in range(40)]
+        rows = [(day, i / 10000, 0.0001 + 0.25 * i / 10000 +
+                 (0.0002 if day >= study.HOLDOUT else 0)) for i, day in enumerate(dates)]
+        self.assertAlmostEqual(study.fit_model(rows)['holdout']['regression_mse'], 0.0002 ** 2)
+
+    def test_registered_calendar_and_cash_holiday(self):
+        calendar = study.fixed_calendar()
+        self.assertIsNone(calendar[date(2026, 11, 26)])
+        self.assertEqual(calendar[date(2026, 11, 27)][1].hour, 12)
+        self.assertNotIn(date(2026, 11, 28), calendar)
+
     def test_account_and_trade_tools_cannot_be_requested(self):
         for tool in ('account_positions', 'place_order', 'market_chain'):
             with self.assertRaises(ValueError): study.gateway(tool, {})

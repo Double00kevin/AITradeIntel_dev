@@ -80,6 +80,17 @@ def index_bars(body):
     return indexed
 
 
+def fixed_calendar():
+    """Only this registered window; primary NYSE 2026 calendar checked 2026-11-30."""
+    calendar, day = {}, REFERENCE
+    while day <= END:
+        if day.weekday() < 5:
+            calendar[day] = None if day == date(2026, 11, 26) else (
+                stamp(day, '08:30'), stamp(day, '12:00' if day == date(2026, 11, 27) else '15:00'))
+        day += timedelta(days=1)
+    return calendar
+
+
 def build_sample(bars, calendar):
     rows, excluded, prior = [], [], None
     for day, hours in sorted(calendar.items()):
@@ -160,19 +171,19 @@ def run():
     health, _ = gateway('gateway_health', {})
     if health.get('error') or health.get('auth') != 'ok' or health.get('status') == 'blocked':
         raise RuntimeError('Existing gateway is not ready; do not bypass its guard')
+    calendar = fixed_calendar()
+    checked_day = date(2026, 11, 27)
+    body, calendar_hash = gateway('market_hours', {'markets': ['equity'], 'date': str(checked_day)})
+    if session_hours(body, checked_day) != calendar[checked_day]:
+        raise ValueError('Schwab and official cash-calendar boundaries disagree')
+    receipts = [{'source': 'https://www.nyse.com/trade/hours-calendars',
+                 'verified_on': '2026-11-30', 'scope': '2026-10-16 through 2026-11-27'},
+                {'date': str(checked_day), 'sha256': calendar_hash, 'received_at': body['receivedAt']}]
     history, digest = gateway('market_history', {
         'symbol': CONTRACT, 'frequencyType': 'minute', 'frequency': 1,
         'startDate': int(stamp(REFERENCE, '00:00').timestamp() * 1000),
         'endDate': int(stamp(END + timedelta(days=1), '00:00').timestamp() * 1000)})
     bars = index_bars(history)
-    calendar, receipts = {}, []
-    day = REFERENCE
-    while day <= END:
-        if day.weekday() < 5:
-            body, calendar_hash = gateway('market_hours', {'markets': ['equity'], 'date': str(day)})
-            calendar[day] = session_hours(body, day)
-            receipts.append({'date': str(day), 'sha256': calendar_hash, 'received_at': body['receivedAt']})
-        day += timedelta(days=1)
     rows, exclusions = build_sample(bars, calendar)
     metrics = fit_model(rows)
     return {'status': 'COMPLETED_BOUNDED_PILOT', 'study': 'I-005 / H6-11 NQ adaptation',
