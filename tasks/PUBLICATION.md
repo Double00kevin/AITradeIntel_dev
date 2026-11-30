@@ -83,3 +83,19 @@ These files have never been published. Publishing them is optional and up to the
 - **Scope:** only these two Drive files were written. AGENTS.md and the knowledge folder retain their listing metadata; knowledge contents were not downloaded, rehashed or changed. Local research, knowledge and AGENTS.md are unchanged. No sharing, connection, subscription or schedule changes.
 - **Gap prevention:** the required closeout instructions are included in both published references. A read-only local hash check failed with exit 1 against Publication 2 before upload, correctly naming both stale references. Its manifest now records Publication 3's verified readback; agents must rerun the check before closeout and explicitly report pending publication on failure. The check does not contact Drive or replace live readback verification after an upload.
 - **Version boundaries:** AGENTS.md remains at Publication 2 and still equals the unchanged local file. The optional result/decision/publication records listed above remain local/private-backup records; no new Drive files were created. README/STATUS contain the current operational checkpoint for Drive-only readers. Earlier pilot and knowledge-integrity limitations remain in force.
+
+## Publication 4: first I-003 skill closeout
+
+- **Result:** PASS for both existing references. This publication is the required closeout of the owner's approved first I-003 skill assignment under DEC-008; no separate publication reminder was needed.
+- **Source commit:** `931ec44dcbcb9c3bf82eb8d526a97acf2334ffe6`. README/STATUS were finalized and committed before upload. The subsequent receipt commit changes only this ledger and its local manifest.
+- **Publication date:** 2026-11-30, completed at 10:42:50.216 AM CST (America/Chicago), or `2026-11-30T16:42:50.216Z`. Verification recorded at `2026-11-30T16:43:16Z`.
+- **Method:** Chrome, existing-file Manage versions > Upload new version; independent connector raw-file downloads to temporary files, compared byte for byte and by SHA-256 with the committed sources. No native export or conversion.
+
+| Local source | Preserved Drive ID | Source/readback bytes | SHA-256 of both source and raw Drive download | Drive modified UTC |
+|---|---|---|---|---|
+| README.md | `1PwPYdXBRWiiXP5evNBguPRalbTIr-uXp` | 9,449 | 3282DBAE19918B1EF9B3B86B66ED06078C43D9DC22C8BA3153C61E77648C77D0 | 2026-11-30T16:41:49.521Z |
+| tasks/STATUS.md | `1NdX4bzaqscTLqlukchaDhOi8Cqa97kvj` | 10,282 | DC91B275AB37284DD515BA8137002CF79167648EB122220D70A17463F5878F8D | 2026-11-30T16:42:50.216Z |
+
+- **Metadata/scope:** IDs, names, `text/markdown` MIME, creation times, project-folder parents and owner-only permission lists match before/after. The same four folder entries remain, with exactly one file per reference title. AGENTS.md and knowledge-folder listing metadata are unchanged; their content was not written or rehashed. No sharing, connection, billing or schedule changes.
+- **Closeout gate:** the read-only local check correctly failed before publication, identifying both changed references. The manifest now records the verified Publication 4 hashes; the final local check must pass before reporting completion. The check compares against last readback and is not a live cloud monitor.
+- **Limits:** the skill, index and detailed I-003/validation records remain local/private-backup files; this publication does not create a Drive skill file or establish automatic discovery. README/STATUS describe the first F1 increment, its offline validation limits and explicit file invocation. F2–F10 remain unimplemented. Existing T-001 and knowledge-integrity limitations persist. Raw-download transport is assumed to preserve bytes; both comparisons matched exactly.
