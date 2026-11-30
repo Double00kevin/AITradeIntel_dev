@@ -29,6 +29,10 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
+# Python calculation checks
+__pycache__/
+*.pyc
+
 # Market data (restricted or licensed; not committed without approval)
 data/
 *.csv
