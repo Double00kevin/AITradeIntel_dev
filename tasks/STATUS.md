@@ -1,6 +1,6 @@
 # Assignment status
 
-Last updated: 2026-11-29 (P-001 architecture recovery).
+Last updated: 2026-11-30 (T-001 delivered; qualified review recorded).
 
 | ID | Assignment | Status | Record in this repository |
 |---|---|---|---|
@@ -9,7 +9,7 @@ Last updated: 2026-11-29 (P-001 architecture recovery).
 | D-003 | Financial market knowledge base, 12 documents (00–11) | **Complete** | `knowledge/` (current); `research/archive/D-003-superseded-originals/` (superseded six) |
 | V-001 | Validation of D-003 | **Complete**; four material findings (F01–F04) | No V-001 report on file. Findings are described in `research/D-004-changelog.md` |
 | D-004 | Corrections to six D-003 documents | **Complete**; corrections applied (32 edits) | `research/D-004-changelog.md`; corrected files in `knowledge/` |
-| T-001 | Alfred pre-market pilot | **Scheduled (owner-relayed Alfred inspection)** for 2026-11-30, 7:00 AM Central; execution and results pending | `tasks/T-001.md`: full instructions and reported schedule; no result yet |
+| T-001 | Alfred pre-market pilot | **Delivered once (owner-confirmed); review complete, PARTIAL**. Exact delivery time and full quote accuracy unverified; calendar-estimate discrepancy unresolved | `tasks/T-001.md`; `tasks/results/T-001-review.md` |
 | T-002 | Cross-AI delegation test | **Passed**; native Codex and Grok Build delegation demonstrated | `tasks/results/T-002 Cross-AI Delegation Report.md` |
 | P-001 | Initial architecture | **Approved; original text recovered**. Full operating workflows remain pending | `tasks/P-001.md`; rendered source text in `tasks/P-001-source.txt` |
 | I-001 | Establish the authoritative project repository | **PASS** | `tasks/I-001.md`; baseline commit `481d7e7` |
@@ -22,10 +22,10 @@ Last updated: 2026-11-29 (P-001 architecture recovery).
 
 - The project purpose and boundaries remain in AGENTS.md §1; this is a research, explanation and education operation, with no trade execution or untested claims of an edge.
 - Publication 2 is complete and its documentation closeout was backed up at commit `ddbae6afdf3a68a8bd539d7c669f41385469dbbe`. Drive retains the `159c792` reference snapshot described in `tasks/PUBLICATION.md`.
-- T-001's full saved instructions and owner-relayed schedule inspection are now in `tasks/T-001.md`. This documents the reported existing one-time schedule; it does not create, modify, run or independently query it.
+- T-001's briefing and source links were supplied by the owner, who confirmed one delivery. The focused review is recorded in `tasks/results/T-001-review.md` with a PARTIAL result. Timing, exact price/session verification and a calendar-estimate discrepancy remain unresolved. The saved instructions and historical reported schedule remain in `tasks/T-001.md`.
 - P-001's original text has been recovered. ChatGPT handles planning and coordination in the approved plan; Claude Code handles native desktop delegation. No permanent lead AI was selected, and a unified automatic workflow across all assistants is not implemented. See `tasks/P-001.md`.
 - Work available now: prepare the first scoped I-003 analytical-skill assignment from an existing framework, as proposed in P-001's recovery record. I-003, I-004 and I-005 have not started. Do not invoke every AI for routine questions or repeat T-002 without a specific unresolved need.
-- At the scheduled time: review the actual T-001 briefing and record its delivery, sourcing, accuracy, usefulness and limitations. Then complete Alfred's deferred knowledge-access check before closing I-002. T-001 does not block the preparation work above.
+- Next proposed assignment: complete Alfred's deferred read-only knowledge-access check before closing I-002. T-001's qualified review is complete; a public-source briefing does not demonstrate project knowledge access. No recurring schedule or further assignment was started by this review.
 
 For a new chat, use the restart checklist in README.md. No earlier chat should be treated as complete project memory.
 
@@ -39,11 +39,11 @@ For a new chat, use the restart checklist in README.md. No earlier chat should b
 | I-002D | Grok Bot | Google Drive | **PASS** |
 | Check | ChatGPT | Google Drive | **Verified** |
 | Check | Claude Code | Local repository | **Verified** |
-| Deferred | Alfred | To be determined | **Deferred** until T-001 completes |
+| Deferred | Alfred | To be determined | **Pending; ready for a separate assignment** following T-001's qualified review |
 | I-002E | Claude Code | Private GitHub backup and documentation | **PASS**. Commit `159c792`; subsequent Drive republication and verification recorded as Publication 2 |
 
 Remaining for I-002:
-- Alfred knowledge access, after T-001.
+- Alfred knowledge access; T-001's qualified review is now recorded, but does not verify that access.
 
 Publication 2 is complete: AGENTS.md, README.md and tasks/STATUS.md were republished from commit `159c792ffb6de50a6d05f00c00f19d399d633bbc`, preserving the existing Drive file IDs. Raw readback matched the source bytes and SHA-256 hashes. Of those three reference files, this later documentation closeout changes local README.md and tasks/STATUS.md; Drive retains the recorded Publication 2 snapshot. No further Drive changes are included in this closeout.
 
@@ -54,7 +54,7 @@ The results for I-002A, C and D and the ChatGPT check are as confirmed by the ow
 This section only records limitations already documented in the deliverables. No new research was done to produce it.
 
 **Repository records**
-- The V-001 report and T-001 results are not in the repository. P-001's architecture text has now been recovered from the original project chat; the approval was already recorded in DEC-003. T-001's saved schedule is documented from an owner-relayed Alfred report, with execution still pending.
+- The V-001 report is not in the repository. P-001's architecture text has been recovered from the original project chat; approval was already recorded in DEC-003. T-001's review is now in the repository with a PARTIAL result: single delivery is owner-confirmed; exact timing, full price/session verification and a calendar-estimate discrepancy remain unresolved.
 - The Google Drive reference copies are published manually and can lag behind the local repository. Publication 2 verified exact bytes and SHA-256 for the three reference files against commit `159c792`; the twelve knowledge copies' cloud-side byte integrity remains unverified. See `tasks/PUBLICATION.md` for publication versions and subsequent local tracking changes.
 
 **D-001: multi-AI orchestration** (see D-001 §9, "Remaining uncertainties")

@@ -35,21 +35,21 @@ AITradeIntel_dev/
 │   ├── P-001.md         Recovered approved architecture and role map
 │   ├── P-001-source.txt Rendered architecture message preserved from the original chat
 │   ├── T-001.md         Alfred pilot instructions and reported schedule
-│   └── results/         Operational test results (T-002)
+│   └── results/         Operational test results (T-001 review, T-002)
 └── decisions/
     └── DECISIONS.md     Decision log
 ```
 
-## Current status (2026-11-29)
+## Current status (2026-11-30)
 
 - Research phase complete: D-001, D-002 and D-003, validated by V-001 and corrected by D-004.
 - Cross-AI delegation test T-002 passed.
 - Initial architecture (P-001) approved; its original text is now recovered in [tasks/P-001.md](tasks/P-001.md). ChatGPT's initial role is planning and coordination; Claude Code's is native desktop delegation. No permanent lead AI was selected, and the full automatic multi-agent workflow remains unfinished.
 - I-001 (this repository): **PASS**.
-- I-002 (cross-agent knowledge access): **in progress**. Codex, Claude Code and Grok Build have verified local access; Duet, Grok Bot and ChatGPT have verified Google Drive access. Alfred's access check remains deferred until T-001 completes.
+- I-002 (cross-agent knowledge access): **in progress**. Codex, Claude Code and Grok Build have verified local access; Duet, Grok Bot and ChatGPT have verified Google Drive access. Alfred's access check is pending a separate assignment after T-001's qualified review.
 - Publication 2 of AGENTS.md, README.md and tasks/STATUS.md is complete, with exact-byte and SHA-256 readback verification against commit `159c792`. Drive retains that snapshot while local tracking documents are updated. See [tasks/PUBLICATION.md](tasks/PUBLICATION.md).
 - The repository is backed up to a private GitHub repository (I-002E).
-- T-001, the Alfred pre-market pilot, is scheduled for 2026-11-30 at 7:00 AM Central according to Alfred's inspection relayed by the owner. The full instructions and reported schedule are preserved in [tasks/T-001.md](tasks/T-001.md). Execution and results are pending.
+- T-001, the Alfred pre-market pilot, was delivered once according to the owner. Its [focused review](tasks/results/T-001-review.md) is complete with a **PARTIAL** result: several facts and the requested structure check out; exact timing, full price/session verification and a calendar-estimate discrepancy remain unresolved. [tasks/T-001.md](tasks/T-001.md) preserves the instructions and historical schedule report.
 
 `tasks/STATUS.md` has the full status table.
 
@@ -71,6 +71,6 @@ The project must be recoverable from the repository without relying on a previou
 4. Distinguish direct evidence from owner-relayed reports. A saved schedule is not a completed run; an accessible reference file is not a tested workflow.
 5. Identify missing records explicitly. Use the recovered P-001 source and provenance rather than reconstructing its contents or promoting an earlier research recommendation into a permanent leadership decision.
 
-At this checkpoint, prepare the first scoped I-003 analytical-skill assignment using P-001's recovered implementation sequence; skill implementation and I-004/I-005 remain pending. Review T-001's actual briefing after its scheduled run and then address Alfred's deferred knowledge-access check. The pilot does not require suspending other authorized preparation, and no duplicate schedule is needed.
+At this checkpoint, the next proposed assignment is Alfred's deferred read-only knowledge-access check under I-002. T-001's qualified review is recorded; it does not prove project knowledge access. Preparation of the first scoped I-003 analytical-skill assignment remains available using P-001's recovered sequence; skill implementation and I-004/I-005 remain pending. No recurring briefing or duplicate schedule was created.
 
 When an authorized assignment changes project state, keep the applicable status, decision and result records consistent within that assignment's scope. Follow the repository's commit, backup and publication rules. Later local tracking updates do not silently update the published Drive snapshot; check the publication log for its exact source version.
