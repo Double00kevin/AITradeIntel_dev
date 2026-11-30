@@ -39,3 +39,9 @@ Decisions that shape this project. Each entry records the decision, who made it 
 - **Date:** 2026-11-29 · **Decided by:** owner (I-002E brief)
 - **Decision:** The Google Drive folder holds published reference copies for agents that only have Drive access. The owner publishes them by hand. No automatic sync is set up, and none may be set up without owner approval.
 - **Consequence:** Drive copies can lag behind the local repository. `tasks/PUBLICATION.md` records what was published, from which baseline, and what needs republishing.
+
+## DEC-008: Include the two status references in assignment closeout
+- **Date:** 2026-11-30 · **Decided by:** owner, directing the existing README.md and STATUS.md refresh and asking that the gap be prevented before moving on.
+- **Decision:** when an owner-approved assignment changes README.md or tasks/STATUS.md, its manual closeout includes replacing the changed file in the same existing Drive ID, with raw-byte/hash and metadata verification. This narrow standing authorization covers those two references only; the owner can override it in an assignment. It does not authorize other Drive writes, new files, sharing changes, background sync, scheduled publication or charges.
+- **Implementation:** both published references carry the closeout rule. `scripts/Test-ReferencePublication.ps1` is a read-only local check against `tasks/reference-publication.json`; mismatches or invalid records fail with exit 1. It checks the last verified readback, not the live cloud. Store receipts in the local ledger/manifest after uploading finalized committed sources; do not create a repeated-edit loop in the references themselves.
+- **Failure handling:** report **Drive publication pending** and keep publication closeout open when a changed reference has not been verified. A local commit/GitHub push is insufficient to claim that Drive is current. Existing AGENTS.md and knowledge files remain unchanged in this two-file assignment.

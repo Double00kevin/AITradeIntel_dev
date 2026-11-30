@@ -10,7 +10,7 @@ It is **not** a trading platform, an execution system or a signal generator. Not
 |---|---|
 | **Authoritative repository** | This local folder, `C:\Users\doubl\Projects\AITradeIntel_dev`. All edits happen here. |
 | **Private backup** | [github.com/Double00kevin/AITradeIntel_dev](https://github.com/Double00kevin/AITradeIntel_dev) (private; remote `origin`) |
-| **Published reference copies** | Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev. The owner publishes these manually; there is no automatic sync. See [tasks/PUBLICATION.md](tasks/PUBLICATION.md). |
+| **Published reference copies** | Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev. Publication is an owner-approved manual action; README and STATUS refreshes are included in approved assignment closeouts under DEC-008. There is no automatic sync. See [tasks/PUBLICATION.md](tasks/PUBLICATION.md). |
 
 ## Directory structure
 
@@ -28,6 +28,7 @@ AITradeIntel_dev/
 │   └── archive/
 │       └── D-003-superseded-originals/   ARCHIVED, NOT AUTHORITATIVE
 ├── skills/              Analytical skills (I-003, pending)
+├── scripts/             Local checks, including reference-publication freshness
 ├── tasks/
 │   ├── STATUS.md        Assignment status, limitations, research gaps
 │   ├── PUBLICATION.md   Google Drive publication log and republication list
@@ -47,7 +48,7 @@ AITradeIntel_dev/
 - Initial architecture (P-001) approved; its original text is now recovered in [tasks/P-001.md](tasks/P-001.md). ChatGPT's initial role is planning and coordination; Claude Code's is native desktop delegation. No permanent lead AI was selected, and the full automatic multi-agent workflow remains unfinished.
 - I-001 (this repository): **PASS**.
 - I-002 (cross-agent knowledge access): **complete for the recorded access/publication scope**. Earlier checks retain their recorded provenance. Alfred passed a directly observed [interactive retrieval check](tasks/results/I-002-Alfred-knowledge-access.md): AGENTS.md and three knowledge documents matched local sources. Future scheduled-run access and full automatic coordination remain unverified.
-- Publication 2 of AGENTS.md, README.md and tasks/STATUS.md is complete, with exact-byte and SHA-256 readback verification against commit `159c792`. Drive retains that snapshot while local tracking documents are updated. See [tasks/PUBLICATION.md](tasks/PUBLICATION.md).
+- Publication 2 established the earlier reference snapshot. Current README/STATUS publication versions, dates and readback hashes are recorded in [tasks/PUBLICATION.md](tasks/PUBLICATION.md) and [tasks/reference-publication.json](tasks/reference-publication.json). AGENTS.md and the knowledge files are unchanged by the current reference refresh.
 - The repository is backed up to a private GitHub repository (I-002E).
 - T-001, the Alfred pre-market pilot, was delivered once according to the owner. Its [focused review](tasks/results/T-001-review.md) is complete with a **PARTIAL** result: several facts and the requested structure check out; exact timing, full price/session verification and a calendar-estimate discrepancy remain unresolved. [tasks/T-001.md](tasks/T-001.md) preserves the instructions and historical schedule report.
 
@@ -73,4 +74,14 @@ The project must be recoverable from the repository without relying on a previou
 
 At this checkpoint, I-002 is complete for its recorded scope and T-001's qualified review is recorded. The next proposed assignment is the first scoped I-003 analytical skill using P-001's recovered sequence; skill implementation and I-004/I-005 remain pending. No recurring briefing or duplicate schedule was created.
 
-When an authorized assignment changes project state, keep the applicable status, decision and result records consistent within that assignment's scope. Follow the repository's commit, backup and publication rules. Later local tracking updates do not silently update the published Drive snapshot; check the publication log for its exact source version.
+## Required assignment closeout: keep the shared status current
+
+The owner's 2026-11-30 direction makes refreshing the two existing Drive references part of an approved assignment whenever README.md or tasks/STATUS.md changes (DEC-008). Preserve these IDs: README.md `1PwPYdXBRWiiXP5evNBguPRalbTIr-uXp`; STATUS.md `1NdX4bzaqscTLqlukchaDhOi8Cqa97kvj`. Other Drive writes need their own approved scope.
+
+1. Finish the result and status edits locally, then commit the exact source files. Include enough findings and next-action context in STATUS for Drive-only agents; result links may point to records available only in the local repository/private backup.
+2. Run the read-only PowerShell check `& .\scripts\Test-ReferencePublication.ps1` from the repository root. Exit 1 means publication is pending; a local commit or GitHub push alone does not close that gap.
+3. Replace the content of each changed reference in its existing Drive file. Verify raw readback bytes and SHA-256 against the committed source, plus IDs, names, MIME types, parents, permissions and absence of duplicates.
+4. Update only the local publication ledger/manifest with the verified source commit, hashes and publication time, then commit and back up the closeout. Run the check again. Keep verification receipts outside README/STATUS so recording them does not make the just-published files stale again.
+5. If access or verification fails, report **Drive publication pending** explicitly and keep the assignment's publication closeout open. Never describe all copies as current. Resume from the verified receipts without repeating successful writes.
+
+The check compares local bytes with the last verified readback; it does not contact Drive or detect later external Drive edits. There is no background sync, scheduled publisher, additional account or paid API. Publication history and historical result records remain intact.

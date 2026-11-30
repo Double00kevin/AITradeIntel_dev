@@ -1,6 +1,6 @@
 # Assignment status
 
-Last updated: 2026-11-30 (Alfred interactive knowledge-access check passed; I-002 complete).
+Last updated: 2026-11-30 (I-002 complete; required reference-publication closeout added).
 
 | ID | Assignment | Status | Record in this repository |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Last updated: 2026-11-30 (Alfred interactive knowledge-access check passed; I-00
 ## Current checkpoint and next action
 
 - The project purpose and boundaries remain in AGENTS.md §1; this is a research, explanation and education operation, with no trade execution or untested claims of an edge.
-- Publication 2 is complete and its documentation closeout was backed up at commit `ddbae6afdf3a68a8bd539d7c669f41385469dbbe`. Drive retains the `159c792` reference snapshot described in `tasks/PUBLICATION.md`.
+- Publication 2 is the historical baseline. Subsequent README/STATUS publication evidence is recorded in `tasks/PUBLICATION.md` and `tasks/reference-publication.json`; do not infer the latest reference version from the old Publication 2 commit.
 - T-001's briefing and source links were supplied by the owner, who confirmed one delivery. The focused review is recorded in `tasks/results/T-001-review.md` with a PARTIAL result. Timing, exact price/session verification and a calendar-estimate discrepancy remain unresolved. The saved instructions and historical reported schedule remain in `tasks/T-001.md`.
 - P-001's original text has been recovered. ChatGPT handles planning and coordination in the approved plan; Claude Code handles native desktop delegation. No permanent lead AI was selected, and a unified automatic workflow across all assistants is not implemented. See `tasks/P-001.md`.
 - Work available now: prepare the first scoped I-003 analytical-skill assignment from an existing framework, as proposed in P-001's recovery record. I-003, I-004 and I-005 have not started. Do not invoke every AI for routine questions or repeat T-002 without a specific unresolved need.
@@ -29,6 +29,8 @@ Last updated: 2026-11-30 (Alfred interactive knowledge-access check passed; I-00
 - Next proposed assignment: the first scoped I-003 analytical skill from an existing framework. No recurring schedule or additional assignment was started by the I-002 closeout.
 
 For a new chat, use the restart checklist in README.md. No earlier chat should be treated as complete project memory.
+
+**Required publication closeout (DEC-008):** when an approved assignment changes README.md or this file, refresh the same existing Drive files and verify raw readback before reporting all references current. The owner authorized this narrow closeout step on 2026-11-30. Preserve IDs, names, Markdown MIME, parents and sharing; other Drive changes require approved scope. Run `& .\scripts\Test-ReferencePublication.ps1` locally before closeout. A failure means **Drive publication pending** and must be surfaced. Record receipts in the publication ledger/manifest, not by repeatedly editing the published references. This is manual publication within the approved assignment; no background sync is authorized. Drive-only agents should read the current checkpoint above; linked local-only result records are not automatically published.
 
 ## I-002 breakdown: cross-agent knowledge access
 
@@ -45,7 +47,7 @@ For a new chat, use the restart checklist in README.md. No earlier chat should b
 
 Remaining for I-002: none within the recorded access/publication scope. Scheduled-run persistence, the other nine knowledge files' content access and cloud byte integrity were not established by Alfred's bounded interactive check.
 
-Publication 2 is complete: AGENTS.md, README.md and tasks/STATUS.md were republished from commit `159c792ffb6de50a6d05f00c00f19d399d633bbc`, preserving the existing Drive file IDs. Raw readback matched the source bytes and SHA-256 hashes. Of those three reference files, this later documentation closeout changes local README.md and tasks/STATUS.md; Drive retains the recorded Publication 2 snapshot. No further Drive changes are included in this closeout.
+Publication 2 is complete: AGENTS.md, README.md and tasks/STATUS.md were republished from commit `159c792ffb6de50a6d05f00c00f19d399d633bbc`, preserving their IDs with matching raw readback and hashes. Later README/STATUS refreshes preserve the same IDs and are tracked separately in the publication ledger/manifest. AGENTS.md and the twelve knowledge files are outside the current two-file refresh.
 
 The results for I-002A, C and D and the ChatGPT check are as confirmed by the owner. Their run reports are not in this repository.
 

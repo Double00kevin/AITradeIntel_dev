@@ -1,7 +1,7 @@
 # Google Drive publication log
 
 - **Drive folder:** Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev (https://drive.google.com/drive/folders/1C4t7iP3A7ARvbZav1re2F15qY-vJqZVH)
-- **Method:** manual publication: Publication 1 by the owner; Publication 2 by Codex under explicit owner authorization. No automatic sync exists (DEC-007).
+- **Method:** manual publication by the owner or an authorized agent. DEC-008 includes the two existing README/STATUS references in approved assignment closeouts. No automatic sync exists (DEC-007).
 - **The local repository is authoritative.** If a Drive copy differs from the local file, the local file is correct.
 
 ## Publication 1: I-001 baseline
@@ -50,7 +50,7 @@
 
 ## Publication state after documentation closeout
 
-The three Drive reference files remain pinned to the source commit recorded in Publication 2. Subsequent publication and continuity documentation closeouts update local README.md and tasks/STATUS.md; those tracking changes have not been republished. AGENTS.md is unchanged. Any future Drive update needs a separate owner-approved assignment.
+Publication 2 records the earlier three-file snapshot. Later README/STATUS publication receipts appear below as separate entries; `tasks/reference-publication.json` holds the last verified readback for those two files. AGENTS.md is unchanged. DEC-008 provides narrow standing authorization for README/STATUS refreshes within approved assignment closeouts; other Drive writes still require separately approved scope.
 
 The twelve local knowledge documents are unchanged since `481d7e7` and were not republished. Their cloud-side byte integrity remains unverified.
 
@@ -61,3 +61,4 @@ These files have never been published. Publishing them is optional and up to the
 - `tasks/results/T-001-review.md` (2026-11-30 qualified pilot review)
 - `tasks/results/I-002-Alfred-knowledge-access.md` (2026-11-30 interactive retrieval result)
 - `tasks/P-001.md` and `tasks/P-001-source.txt` (architecture recovery and preserved rendered source)
+- `tasks/reference-publication.json` and `scripts/Test-ReferencePublication.ps1` (local verification record and closeout check)
