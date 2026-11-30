@@ -1,0 +1,48 @@
+# AITradeIntel — operating guide
+
+This is the I-004 workflow entry point. Kevin asks a normal question; one capable assistant selects the relevant procedure and delivers the answer. No permanent lead is appointed and no automatic multi-assistant orchestration is implied.
+
+## Access and routing
+
+- **Local assistants:** read AGENTS.md, README.md, tasks/STATUS.md and skills/README.md. Canonical procedures remain in skills/. Project discovery adapters named `ait-<canonical-name>` under .agents/skills and .claude/skills point to those files. They add no permissions or tools. An assistant must actually retrieve the canonical procedure, not stop at the adapter.
+- **Cloud assistants:** read the existing published project README.md and STATUS.md through the already-authorized Drive connection. The README's Cloud workflow entry point routes to D-003-09 F1–F10 and carries the operational safeguards. Use corrected knowledge versions; the current publication receipt is described in the shared status. Local file paths in a Drive copy do not establish local filesystem access.
+- **Context:** the local repository is authoritative. A familiar answer or prior conversation is not evidence of fresh retrieval. Record whether a procedure was read, only listed, unavailable or supplied as text. Never claim future-session/scheduled access from a successful current read.
+- **Normal requests:** "Give me the market context" → briefing/F3; "Why did NQ just move?" → F4; "What does this release mean?" → F1; "Explain this company news" → F2; "Is this headline true?" → F9; "Teach me today's lesson" → education below. Other questions use the skills index. Within one request, reuse relevant steps without spawning another assistant unless that request calls for delegation.
+
+## Briefing workflow
+
+**Owner-facing use:** ask Alfred or another available assistant for a briefing for a named date/session, or use a separately approved existing schedule. The former T-001 run was one-time. I-004 does not make it recurring, create another schedule or promise unattended delivery.
+
+1. Establish requested date/session, actual cutoff, current time and delivery destination. If the pre-market window has passed, label an on-demand update with its real cutoff; never backdate it to 7 a.m.
+2. Retrieve the primary event calendar and meaningful overnight/company developments. Use F3 for backdrop, F1/F2 for substantive catalysts and F9 for uncertain headlines. Use F6 for a relevant cross-asset claim and F7 only for levels with verified contract/session/time provenance. Inverse products require F8 and current issuer verification.
+3. Cover market narrative, today's sourced CT catalysts, up to five substantiated stock investigations (no quota), bearish context/products if verifiable, futures context, one educational takeaway and data availability. The short main briefing should be readable in under five minutes. Material claims carry links and source/as-of times; delayed/stale information is labelled.
+4. Missing prices, breadth, consensus or private apps means a useful verified partial briefing. Do not sign in, add a connector, buy data, use paid APIs, invent a price/level or wait for missing access. Do not include account information or trading instructions.
+5. Deliver once to the requested destination. Scheduling changes, sending to third parties or a new delivery channel need their own explicit scope. A draft/interactive test is not evidence of scheduled execution.
+
+## On-demand explanation workflow
+
+Identify instrument/event and the relevant interval/cutoff. Ask one concise clarification only when ambiguity changes the answer; otherwise proceed with stated scope. For a move with unknown cause, build the timeline (F4) before choosing a headline. For an identified release, read its original primary source (F1); for a company, the relevant filing/IR document (F2). Test a narrative (F9/F6) only to the extent relevant.
+
+Return: what was observed; what changed versus sourced expectations; a plain causal mechanism labelled as theory/interpretation; contrary evidence and plausible alternatives; what would invalidate the reading; missing/stale inputs and qualitative confidence. Primary confirmation of an announcement is not proof that it caused a price move. "Cause unknown" is useful. Do not pad missing observations with invented participants, positioning or probabilities.
+
+## Education workflow
+
+Use D-003-10's curriculum and its knowledge cross-references. With no preserved progress, start at the first lesson or the topic Kevin requests; do not invent completed lessons or mastery. A real event may select a relevant lesson through the curriculum's calendar overlay, without claiming every earlier lesson completed.
+
+Deliver a short plain-English concept, causal chain, clearly hypothetical example when real data is unavailable, one practical observation in the owner's existing platform, and one knowledge-check question. Wait for the owner's actual answer before assessing it. Teach in a 10–20 minute session when requested; do not silently create a daily task. Use F10 for a session debrief, preserve the original plan and separate outcome from reasoning quality. Lesson/progress logging needs explicit storage scope; never include brokerage/account data in repository records.
+
+## Validation and operating boundaries
+
+**Offline/currentness boundary:** the curriculum's calendar overlay and historical examples are teaching material, not primary verification of today's schedule or market facts. With external retrieval disabled, leave all current calendar/quote claims unverified, omit their numeric values, and use explicitly hypothetical educational numbers. Do not label a current date, event time, forecast or historical example figure VERIFIED FACT merely because it appears in a knowledge file. Read the shared conventions before applying a canonical procedure; a citation to an unopened reference does not establish compliance.
+
+Deployment and validation are separate: adapter presence, live catalog discovery, content retrieval, behavioral output and scheduled execution are different evidence. I-004's deployment/result record must distinguish them per assistant. Do not rerun every AI for routine market questions.
+
+Use a focused read-only test per available assistant, with synthetic inputs where no licensed data is needed. Cover one useful briefing fallback, one explanation with a known missing/late input, and one education response that does not invent the owner's answer. Actual current facts need primary verification. Keep raw private conversations and market datasets out of result records; preserve only task-specific evidence and qualitative findings.
+
+No charges, trade execution, new credentials/connections, broad account access, new schedules or market-data archives are authorized by this guide. Existing API-key environment variables must not become a billing fallback for desktop checks; verify subscription authentication using status commands only. Do not read credentials or authentication files.
+
+## Closeout and recovery
+
+Update the result/status records, finalize the published references, commit the source and refresh the existing Drive README/STATUS under DEC-008. Verify raw byte equality, SHA-256, IDs, names, format, parent and permissions; record receipts outside the references. Run scripts/Test-ReferencePublication.ps1 and back up the committed closeout to origin. An unresolved access/discovery/run failure remains explicit; do not claim all assistants deployed or workflows passed if only files were installed.
+
+Rollback is removal of only this assignment's generated project adapters and restoration of the recorded prior reference versions/source commits. No user authentication, global settings, original knowledge or prior results need alteration.

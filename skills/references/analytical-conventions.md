@@ -14,6 +14,7 @@ Use the fewest relevant skills in one assistant. Following a cross-reference is 
 - Align return windows, units, seasonal adjustments, dated futures contracts, sessions and bar conventions before comparing. Keep cash/ETF/futures proxies, last trade/settlement, price/NAV and daily/intraday observations distinct. Daily series cannot confirm a particular minute. Unknown quote time/session cannot establish a timed numeric reaction.
 - Use first-reported information for contemporaneous explanations. Mark revisions and information available only afterward. Define criteria before classifying; disclose retrospective analysis instead of pretending it was specified in advance.
 - Missing data means a narrower conclusion, not a fabricated substitute or a long access hunt. Describe unknowns and what observation would resolve them. A hypothetical fixture stays explicitly hypothetical.
+- A curriculum calendar or historical worked example is not a freshly verified source for today's event schedule or market figures. In offline checks omit current calendar/quote values, keep those fields unverified, and use clearly hypothetical numeric teaching examples. Do not promote an unopened reference or a knowledge-file quotation into primary verification.
 
 ## Output and stopping rule
 
