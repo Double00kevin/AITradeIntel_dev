@@ -32,6 +32,7 @@ AITradeIntel_dev/
 │   ├── STATUS.md        Assignment status, limitations, research gaps
 │   ├── PUBLICATION.md   Google Drive publication log and republication list
 │   ├── I-001.md         Repository-setup assignment record
+│   ├── T-001.md         Alfred pilot instructions and reported schedule
 │   └── results/         Operational test results (T-002)
 └── decisions/
     └── DECISIONS.md     Decision log
@@ -46,7 +47,7 @@ AITradeIntel_dev/
 - I-002 (cross-agent knowledge access): **in progress**. Codex, Claude Code and Grok Build have verified local access; Duet, Grok Bot and ChatGPT have verified Google Drive access. Alfred's access check remains deferred until T-001 completes.
 - Publication 2 of AGENTS.md, README.md and tasks/STATUS.md is complete, with exact-byte and SHA-256 readback verification against commit `159c792`. Drive retains that snapshot while local tracking documents are updated. See [tasks/PUBLICATION.md](tasks/PUBLICATION.md).
 - The repository is backed up to a private GitHub repository (I-002E).
-- T-001, the Alfred pre-market pilot, is scheduled for 2026-11-30 at 7:00 AM Central. Results are pending.
+- T-001, the Alfred pre-market pilot, is scheduled for 2026-11-30 at 7:00 AM Central according to Alfred's inspection relayed by the owner. The full instructions and reported schedule are preserved in [tasks/T-001.md](tasks/T-001.md). Execution and results are pending.
 
 `tasks/STATUS.md` has the full status table.
 
@@ -57,3 +58,17 @@ AITradeIntel_dev/
 3. For market knowledge, start with [knowledge/D-003-00-executive-summary.md](knowledge/D-003-00-executive-summary.md). Then check gaps and conflicts in [knowledge/D-003-11-source-index-and-research-gaps.md](knowledge/D-003-11-source-index-and-research-gaps.md).
 4. For data-source questions, read [research/D-002-market-data-discovery.md](research/D-002-market-data-discovery.md). For agent-orchestration questions, read [research/D-001-multi-ai-orchestration.md](research/D-001-multi-ai-orchestration.md).
 5. Use only `knowledge/` as current knowledge. Never quote files from `research/archive/` as current.
+
+## Resume in a new chat
+
+The project must be recoverable from the repository without relying on a previous assistant's conversation memory. Start a new chat with an assistant that can read this repository and ask it to:
+
+1. Read AGENTS.md and this README, then [tasks/STATUS.md](tasks/STATUS.md), [decisions/DECISIONS.md](decisions/DECISIONS.md) and [tasks/PUBLICATION.md](tasks/PUBLICATION.md).
+2. Read the current assignment record and relevant results. For the next operational milestone, read [tasks/T-001.md](tasks/T-001.md).
+3. Summarize the four intended activities from AGENTS.md §1, verified progress, outstanding work, missing evidence and the next proposed assignment before making changes.
+4. Distinguish direct evidence from owner-relayed reports. A saved schedule is not a completed run; an accessible reference file is not a tested workflow.
+5. Identify missing records explicitly. P-001 is recorded as approved, but its architecture document is absent. Retrieve the original or seek an owner-approved replacement; do not invent its contents or treat a reconstruction as approved.
+
+At this checkpoint, the next action is to review T-001's actual briefing after its scheduled run, record the evaluation, then address Alfred's deferred knowledge-access check. I-003, I-004 and I-005 remain pending and require their own assignments. No duplicate pilot schedule is needed.
+
+When an authorized assignment changes project state, keep the applicable status, decision and result records consistent within that assignment's scope. Follow the repository's commit, backup and publication rules. Later local tracking updates do not silently update the published Drive snapshot; check the publication log for its exact source version.

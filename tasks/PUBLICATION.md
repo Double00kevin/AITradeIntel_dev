@@ -50,10 +50,11 @@
 
 ## Publication state after documentation closeout
 
-The three Drive reference files remain pinned to the source commit recorded in Publication 2. This later documentation closeout updates local README.md and tasks/STATUS.md; those tracking changes have not been republished. AGENTS.md is unchanged. Any future Drive update needs a separate owner-approved assignment.
+The three Drive reference files remain pinned to the source commit recorded in Publication 2. Subsequent publication and continuity documentation closeouts update local README.md and tasks/STATUS.md; those tracking changes have not been republished. AGENTS.md is unchanged. Any future Drive update needs a separate owner-approved assignment.
 
 The twelve local knowledge documents are unchanged since `481d7e7` and were not republished. Their cloud-side byte integrity remains unverified.
 
 These files have never been published. Publishing them is optional and up to the owner:
 - `tasks/PUBLICATION.md` (this file)
 - `decisions/DECISIONS.md`
+- `tasks/T-001.md` (pilot instructions and owner-relayed schedule inspection)
