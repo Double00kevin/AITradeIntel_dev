@@ -223,6 +223,13 @@ These files have never been published. Publishing them is optional and up to the
 - **Gateway after browser closeout:** this chat's JavaScript session was reset; at `2026-12-01T14:29:30.822Z`, the named client reported streaming/auth OK, streamConnected true, stale false, error null. Gateway files/configuration/guard were not changed and no other application was stopped. This is verified sequential operation, not a permanent simultaneous-browser compatibility fix.
 - **Gate/limits:** the pre-upload gate correctly reported both references pending. The updated manifest records Publication 11 readback; the final passing gate checks local equality with those bytes, not ongoing live cloud state. Raw download transport is assumed to preserve bytes. Future scheduled delivery and future retrieval/access remain future evidence; no follow-up monitoring schedule was added.
 
-## Pending reference refresh: DEC-012 (December 2, 2026)
+## Publication 12: DEC-012 independent review (December 2, 2026)
 
-Local README and STATUS now describe the independent reviewer rule. The local publication check reports both files pending. This session has read-only access to the original repository's Git metadata, so the source commit required by DEC-008 and its GitHub backup remain pending. Both Drive IDs and the Publication 11 readback manifest are preserved. Resume at the source commit, then verify same-ID replacements against the committed bytes and record the receipt.
+Kevin pushed source commit `6102c4a3827103ca2096debdf31a0f5a29d1b512` to GitHub main and uploaded new versions of the two existing Drive files after the connector returned 403 on each write. The source commit was verified on GitHub. At `2026-12-02T18:59:54Z` independent raw Drive downloads matched the committed Git blobs and local files byte for byte. The SHA-256 values also matched Drive metadata.
+
+| Local source | Preserved Drive ID | Bytes | SHA-256 | Drive modified UTC |
+|---|---|---:|---|---|
+| README.md | `1PwPYdXBRWiiXP5evNBguPRalbTIr-uXp` | 24,626 | `13abc65c252db0286265e5cbd124629020c3cd8b48a8f75c566b403c981b0c1b` | 2026-12-02T18:58:21.748Z |
+| tasks/STATUS.md | `1NdX4bzaqscTLqlukchaDhOi8Cqa97kvj` | 24,408 | `9d50838481d68e654ff2bdbbc1022c6a0d17b98f56c6f4a35b1f481c35db5a96` | 2026-12-02T18:58:54.414Z |
+
+Both titles, Markdown MIME types, creation times, project parent and owner-only permissions matched the pre-upload check. The folder contained one README, one STATUS, AGENTS.md and the knowledge folder.

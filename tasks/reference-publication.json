@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "publication": 11,
-  "verifiedAtUtc": "2026-12-01T14:30:04Z",
-  "sourceCommit": "40a7155c998028f292d8da13448d43cd626a71e3",
+  "publication": 12,
+  "verifiedAtUtc": "2026-12-02T18:59:54Z",
+  "sourceCommit": "6102c4a3827103ca2096debdf31a0f5a29d1b512",
   "files": [
     {
       "path": "README.md",
       "driveFileId": "1PwPYdXBRWiiXP5evNBguPRalbTIr-uXp",
-      "bytes": 23958,
-      "sha256": "c017c3fe81e12325f756be306157bfbea09cb6cb2fe11f51f98ba77c7b912062"
+      "bytes": 24626,
+      "sha256": "13abc65c252db0286265e5cbd124629020c3cd8b48a8f75c566b403c981b0c1b"
     },
     {
       "path": "tasks/STATUS.md",
       "driveFileId": "1NdX4bzaqscTLqlukchaDhOi8Cqa97kvj",
-      "bytes": 23668,
-      "sha256": "a3fd0c54630afdaf4754b65c3ff120947dfbd66b48ba134ab921b422b235764b"
+      "bytes": 24408,
+      "sha256": "9d50838481d68e654ff2bdbbc1022c6a0d17b98f56c6f4a35b1f481c35db5a96"
     }
   ]
 }
