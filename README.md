@@ -61,6 +61,8 @@ AITradeIntel_dev/
 
 ## How Kevin uses it now
 
+**Ranked movers and forecasts (DEC-012, December 2):** Ask once in the project chat. A second model independently reviews the same tickers, horizon and cutoff through existing subscription access. The answer identifies the participants, missing evidence and what the review changed. For movers it distinguishes fresh company news, matched peer/sector performance and actual scanner eligibility. If the handoff fails, the answer starts with **single-model review**. Quick factual questions use one assistant.
+
 - **Morning:** the briefing is scheduled for **7:00 a.m. Central on weekdays** in the existing [Alfred conversation](https://chatgpt.com/dots/9dd3d744-f405-45df-9a67-a8ec8f99cae6~6ac01bd392508199a5e6b591217628a0), headed **AITradeIntel_dev · Daily brief**. Full cash-market holidays get a short sourced closure notice. Public sources are sufficient; missing private data must be labelled. A saved schedule is verified configuration, not proof that tomorrow's delivery has occurred.
 - **During the session:** ask normally in the repository-backed project chat: “What matters now?”, “Explain that NQ move,” or “What does this release mean?” The assistant chooses the procedure and verifies the data it actually has. You need not name a skill, launch every AI or carry routine validation prompts between assistants. Alfred can answer follow-ups in his chat too, with his own actual source limits; cloud access to local SchwabGateway is not assumed.
 - **Education:** ask “Teach me the next lesson.” The local assistant reads `tasks/LEARNING.md`, uses the curriculum's required references and saves actual answers. Kevin passed the adapted L0.1 attribution check on December 1; its observation/source-tier exercises remain open, and L0.2 is next. Do not repeat the passed question or infer mastery of the full curriculum. Cloud assistants use STATUS's summary; the local progress file is not automatically on Drive.
@@ -99,7 +101,7 @@ Cloud assistants use this section with the existing published knowledge files; n
 
 ### Shared operating safeguards
 
-Use one assistant for a normal question. Retrieve the relevant procedure and cite what was actually read; listing a file or remembering a prior answer is not fresh retrieval. Follow the owner's read-only/no-charge/no-trade rules. No new login, connector, paid request, data archive, delegation or schedule is authorized by this adapter. Respect vendor terms; missing private apps do not prevent a useful partial response.
+Use one assistant for normal factual questions. DEC-012 supplies standing authority for one independent reviewer on ranked mover lists and forecasts through existing subscription access. Give the reviewer the same cutoff and neutral evidence without the first conclusion. Report its actual contribution, or lead with **single-model review** if unavailable. Retrieve the relevant procedure and cite what was actually read. Follow the owner's read-only/no-charge/no-trade rules. New logins, connectors, paid requests, data archives and schedules remain outside this adapter's scope.
 
 Before answering, complete the selected procedure's required knowledge readings. For a curriculum lesson, its Read references are required and Stretch references are optional. If a required section cannot be opened, name it and keep source compliance PARTIAL while delivering the supported answer. Reading only an index, wrapper or syllabus does not complete the underlying reading.
 

@@ -1,6 +1,6 @@
 # Assignment status
 
-Last updated: 2026-12-01 (I-006 daily routine activated; actual briefing/explanation/learning checks recorded, with source and future-run limits retained).
+Last updated: 2026-12-02 (DEC-012 independent review approved for ranked mover lists and forecasts; one same-chat mover review completed).
 
 | ID | Assignment | Status | Record in this repository |
 |---|---|---|---|
@@ -20,6 +20,8 @@ Last updated: 2026-12-01 (I-006 daily routine activated; actual briefing/explana
 | I-006 | Daily-operation acceptance and activation | **Complete for activation and recorded live checks; market accuracy remains PARTIAL.** Existing Alfred recurrence activated; real briefing/explanation delivered, owner lesson answer recorded, market-only client tested. Future delivery and simultaneous browser/gateway operation not proven | `tasks/I-006.md`; `tasks/results/I-006-live-acceptance.md`; `tasks/LEARNING.md`; `scripts/Read-MarketGateway.ps1` |
 
 ## Current checkpoint and next action
+
+- **Ranked movers and forecasts:** DEC-012 authorizes one independent second model via existing subscription access. On Dec 2 the ChatGPT project session obtained a fresh GPT-6.2 Sol review of five US movers with the same 12:07:17 CT cutoff and no prior ranking supplied. It elevated the financing investigation over the chart-only name, found another issuer filing and reported zero confirmed screen matches. A separate local CLI attempt failed before inference. Forecast handoff and cross-provider operation from this chat remain untested. Name the actual participants and changes, or state **single-model review** at the start if unavailable. See [operating guide](../workflows/OPERATIONS.md) and [review record](results/DEC-012-independent-review.md).
 
 - **Authoritative continuation:** I-001–I-005 retain their recorded completed scopes. Owner approved I-006 on December 1; daily-workflow activation and the recorded live checks are now complete. Use the operating entry points below, not another setup/validation loop. Continue already authorized work from its exact record without asking Kevin to restate decisions. No new quantitative experiment, paid source or automatic all-assistant dispatcher is authorized by this closeout. The publication ledger/manifest and gate establish reference closeout; future scheduled delivery is still future evidence.
 - **Morning routine:** existing [Alfred conversation](https://chatgpt.com/dots/9dd3d744-f405-45df-9a67-a8ec8f99cae6~6ac01bd392508199a5e6b591217628a0); same original task ID `6b0c92d76ac081919e47c8186d182c36`, now **AITradeIntel_dev · Pre-market briefing**, enabled weekdays at **07:00 America/Chicago**, no end, same chat. Alfred reports next **2026-12-02 07:00 CST / 13:00Z**; native saved UI independently confirmed Weekdays/07:00 CT/Central Time/no end/same chat and saved instructions. Full cash-market holidays receive only a sourced closure notice. The public-source route needs no specific PC; private-feed/cloud-to-local access is not implied. No duplicate Codex schedule was created.
