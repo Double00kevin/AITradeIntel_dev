@@ -2,6 +2,7 @@
 
 - **Drive folder:** Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev (https://drive.google.com/drive/folders/1C4t7iP3A7ARvbZav1re2F15qY-vJqZVH)
 - **Method:** manual publication by the owner or an authorized agent. DEC-008 includes the two existing README/STATUS references in approved assignment closeouts. No automatic sync exists (DEC-007).
+- **Write route since Publication 13 (2026-12-03):** overwrite the existing file in place in the owner's Google Drive for desktop folder `G:\My Drive\Master Trading\08 - Projects\AITradeIntel_dev`, which keeps the Drive file ID. The Drive connector cannot edit these files (`canEdit` false) and is used read-only to verify IDs, metadata, permissions and downloaded bytes. Never delete and recreate a file: that changes its ID.
 - **The local repository is authoritative.** If a Drive copy differs from the local file, the local file is correct.
 
 ## Publication 1: I-001 baseline
@@ -233,3 +234,17 @@ Kevin pushed source commit `6102c4a3827103ca2096debdf31a0f5a29d1b512` to GitHub 
 | tasks/STATUS.md | `1NdX4bzaqscTLqlukchaDhOi8Cqa97kvj` | 24,408 | `9d50838481d68e654ff2bdbbc1022c6a0d17b98f56c6f4a35b1f481c35db5a96` | 2026-12-02T18:58:54.414Z |
 
 Both titles, Markdown MIME types, creation times, project parent and owner-only permissions matched the pre-upload check. The folder contained one README, one STATUS, AGENTS.md and the knowledge folder.
+
+## Publication 13: DEC-013 Claude-only update (December 3, 2026)
+
+Claude published source commit `fa38df62ffec171fec6dd3bbdbca61c7f5bab108` (pushed to GitHub main) with the owner's approval, by overwriting the three existing files in place in the Google Drive for desktop folder. The Drive connector's `canEdit` was false for these files and the plugin Drive connector could not authenticate, so neither was used to write. AGENTS.md is outside DEC-008's two-file scope and was included at the owner's explicit approval; it was last published in Publication 2.
+
+After sync, connector downloads matched the committed files byte for byte (SHA-256 below). IDs, titles, `text/markdown` MIME types, creation times, project parent and owner-only permissions were unchanged. The folder contained exactly one README.md, STATUS.md and AGENTS.md plus the knowledge folder.
+
+| Local source | Preserved Drive ID | Bytes | SHA-256 | Drive modified UTC |
+|---|---|---:|---|---|
+| README.md | `1PwPYdXBRWiiXP5evNBguPRalbTIr-uXp` | 25,400 | `3d73c65091f1af70fe6bfb064350f2ff64aa242832f2ffb810768e4247eb09ec` | 2026-12-03T15:18:14.894Z |
+| tasks/STATUS.md | `1NdX4bzaqscTLqlukchaDhOi8Cqa97kvj` | 26,074 | `e30dc6cdeedbe5c7bc9b2bd54bb8131043a9303f870e2d3e06d589dbad3c9a29` | 2026-12-03T15:18:15.909Z |
+| AGENTS.md | `1AF3yaK2T76_JcDhinVAcjhNGadwzHfLL` | 6,912 | `43eb9b1cd68e595154dfa41f1135b00ab461a882a1326d82488c7c867f63a2c9` | 2026-12-03T15:18:16.112Z |
+
+The twelve knowledge copies were not changed or hashed.
