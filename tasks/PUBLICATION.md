@@ -248,3 +248,17 @@ After sync, connector downloads matched the committed files byte for byte (SHA-2
 | AGENTS.md | `1AF3yaK2T76_JcDhinVAcjhNGadwzHfLL` | 6,912 | `43eb9b1cd68e595154dfa41f1135b00ab461a882a1326d82488c7c867f63a2c9` | 2026-12-03T15:18:16.112Z |
 
 The twelve knowledge copies were not changed or hashed.
+
+## Publication 14: DEC-013 amendment keeping Grok (December 3, 2026)
+
+Claude published source commit `b096fb3f9745deaf22ceb971b4a3f9c22cb74204` (pushed to GitHub main) at the owner's request ("update the drive copites as well"), by overwriting the three existing files in place in the Google Drive for desktop folder, the DEC-008 route. Before writing, the Drive copies still held the Publication 13 bytes and the connector's `canEdit` was false, as expected. AGENTS.md is outside DEC-008's two-file scope and was included under the owner's request to update the Drive copies; it last changed in Publication 13.
+
+After sync, connector downloads matched the committed files byte for byte (SHA-256 below). IDs, titles, `text/markdown` MIME types, creation times, project parent and owner-only permissions were unchanged. The folder contained exactly one README.md, STATUS.md and AGENTS.md plus the knowledge folder. STATUS.md's "Drive publication pending" line for the README/STATUS update is resolved by this receipt; per DEC-008 the published reference was not edited again.
+
+| Local source | Preserved Drive ID | Bytes | SHA-256 | Drive modified UTC |
+|---|---|---:|---|---|
+| README.md | `1PwPYdXBRWiiXP5evNBguPRalbTIr-uXp` | 25,569 | `2600db39088b9e1db8e878dbda4500229c6ddb7f7b599b50d0b1883e08cb5bf7` | 2026-12-03T15:34:54.165Z |
+| tasks/STATUS.md | `1NdX4bzaqscTLqlukchaDhOi8Cqa97kvj` | 26,150 | `a5541a0aebee055aceb53c64ec012a2f8ae2e58a8450cf58e56dd325572a05f1` | 2026-12-03T15:34:55.278Z |
+| AGENTS.md | `1AF3yaK2T76_JcDhinVAcjhNGadwzHfLL` | 7,002 | `7cfcf3e421692a65276f78b51f6dad51eb61da035da9c4647db407642b4bdb62` | 2026-12-03T15:34:55.308Z |
+
+The twelve knowledge copies were not changed. Their Drive for desktop copies were hashed before this publication and all matched the repository's `knowledge/` files.
