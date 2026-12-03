@@ -2,7 +2,7 @@
 
 This is the I-004 workflow entry point. Kevin asks a normal question; Claude selects the relevant procedure and delivers the answer. No automatic multi-assistant orchestration is implied.
 
-**Claude-only since 2026-12-03 (DEC-013).** Claude Code works locally; Claude Duet uses the published Drive references. ChatGPT, Codex, Alfred, Grok Build and Grok Bot are retired (2026-12-03), and so is the scheduled Alfred briefing. Mentions of them below are marked as retired or historical.
+**Active assistants since 2026-12-03 (DEC-013 as amended):** Claude Code works locally; Claude Duet uses the published Drive references; Grok Build and Grok Bot remain active. ChatGPT, Codex and Alfred are retired (2026-12-03), and so is the scheduled Alfred briefing. Mentions of them below are marked as retired or historical.
 
 ## Access and routing
 
@@ -61,7 +61,7 @@ Update the result/status records, finalize the published references, commit the 
 
 Rollback is removal of only this assignment's generated project adapters and restoration of the recorded prior reference versions/source commits. No user authentication, global settings, original knowledge or prior results need alteration.
 
-DEC-009 separately records Kevin's approved Grok trust for this project and one read-only check (Grok retired 2026-12-03 under DEC-013). That native vendor trust persists outside Git; restoring repository files does not revoke it. If Kevin requests revocation, use the vendor's supported trust controls for this folder, without disabling trust globally or editing its private store directly.
+DEC-009 separately records Kevin's approved Grok trust for this project and one read-only check (Grok kept active under DEC-013 as amended). That native vendor trust persists outside Git; restoring repository files does not revoke it. If Kevin requests revocation, use the vendor's supported trust controls for this folder, without disabling trust globally or editing its private store directly.
 
 ## Quantitative research: existing data route
 

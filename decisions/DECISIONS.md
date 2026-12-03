@@ -19,7 +19,7 @@ Decisions that shape this project. Each entry records the decision, who made it 
 - **Decision:** P-001, the initial architecture, is approved.
 - **Note (superseded 2026-11-29 by the recovery below):** The P-001 document is not in this repository, so its contents are not recorded here and were not reconstructed.
 - **Recovery (2026-11-29):** the original architecture message was recovered from `AITradeIntel_dev Part01` and preserved in `tasks/P-001-source.txt`, with provenance and current implementation limits in `tasks/P-001.md`. It assigns ChatGPT planning, coordination and interactive education; Claude Code native desktop delegation; Alfred scheduled intelligence; and the other agents their initial research/engineering roles. These responsibilities are not permanent assignments. The preceding discussion explicitly stated that no permanent lead AI had been selected. The earlier missing-document note describes the state before this recovery.
-- **Retired in part (2026-12-03, DEC-013):** the ChatGPT, Codex, Alfred and Grok roles in P-001 are retired. Claude (Claude Code and Claude Duet) is the only active assistant. P-001's four activities and its record stay unchanged.
+- **Retired in part (2026-12-03, DEC-013 as amended):** the ChatGPT, Codex and Alfred roles in P-001 are retired. Claude (Claude Code and Claude Duet), Grok Build and Grok Bot remain active. P-001's four activities and its record stay unchanged.
 
 ## DEC-004: Shared, vendor-neutral agent instructions
 - **Date:** 2026-11-29 · **Decided by:** owner (I-001 brief)
@@ -55,7 +55,8 @@ Decisions that shape this project. Each entry records the decision, who made it 
 - **Reviewed scope:** the vendor's unified folder trust covers project instructions/skills, hooks and project MCP/LSP configuration. Before approval, `grok inspect --json` reported projectTrusted false, zero analytical skills, no project instructions, two existing bridge-plugin hook sources waiting for trust, and zero MCP/LSP server entries. The two sources were the existing Codex and Grok Build plugins. Their lifecycle/optional stop-review definitions were inspected without opening credentials or local settings.
 - **Implementation evidence:** after the approved trust operation, the same diagnostic reports projectTrusted true and all ten ait- skills as project-scoped, user-invocable entries under .agents/skills. Runtime behavior is recorded separately in the I-004 result. Authentication, sharing, trade permissions and paid API use were not granted. Child validation processes remove API-key fallbacks without reading their values.
 - **Boundary:** future project hook/server changes are security-relevant within this trusted workspace and still require their own authorized scope. Do not create additional trust entries, disable folder trust or rewrite the vendor trust store directly. Use the vendor's supported trust controls if the owner later requests revocation.
-- **Retired (2026-12-03, DEC-013):** Grok Build is no longer used in this project. The vendor-side folder trust lives outside Git and was not changed by this repository update; the owner can revoke it with Grok's own trust controls if Grok Build is still installed.
+- **Retired (2026-12-03, DEC-013):** Grok Build was briefly marked retired here.
+- **Reinstated (2026-12-03, DEC-013 amendment):** the owner kept Grok, so Grok Build is active again and this trust decision stays in force. The vendor-side trust was never changed.
 
 ## DEC-010: I-005 uses the existing SchwabGateway market-data route
 - **Date:** 2026-11-30 · **Decided by:** owner, authorizing I-005 with approved data and directing use of the existing SchwabGateway after correcting the moomoo futures premise.
@@ -77,16 +78,17 @@ On December 2, 2026 Kevin approved one independent reviewer by default for ranke
 
 - **Amended (2026-12-03, DEC-013):** the ChatGPT reviewer route and the local Codex CLI route are retired. The independent reviewer is now a fresh Claude session or subagent, preferably a different Claude model, given only the neutral evidence packet. Because both reviewers come from one provider, the answer must say so; this is not cross-provider review. If no fresh Claude reviewer is available, lead with **single-model review**. The December 2 ChatGPT review stays on record as history.
 
-## DEC-013: Claude-only project; ChatGPT, Codex, Alfred and Grok retired
+## DEC-013: ChatGPT, Codex and Alfred retired (Grok kept, as amended)
 - **Date:** 2026-12-03 · **Decided by:** owner ("Make AITradeIntel_dev Claude-only: remove ChatGPT, Codex and Alfred from the project"), following the Dec 2 project audit, after ChatGPT was removed from the owner's PC.
 - **Decision:** Claude is the only assistant used in this project: Claude Code locally and Claude Duet (Anthropic's agent) through the published Drive references. Retired as of 2026-12-03:
   - **ChatGPT:** its planning, coordination and education role from P-001, and its DEC-012 reviewer route.
   - **Codex:** OpenAI's coding agent, used for earlier repository work, Drive uploads and validation.
   - **Alfred:** the ChatGPT Dots agent, including the weekday 07:00 CT briefing (T-001, I-006).
-  - **Grok Build and Grok Bot:** retired because the project is now Claude-only.
+  - ~~**Grok Build and Grok Bot:** retired because the project is now Claude-only.~~ Reversed the same day; see the amendment below.
 - **Retired, not erased:** every historical record (D-001, T-001, T-002, P-001, I-002 to I-006, results and the publication log) stays as written. Retired items are marked "Retired (2026-12-03)" where the live documents mention them. Their completed work stays valid within its recorded scope. No files or branches were deleted.
 - **Morning briefing:** retired with no replacement. Briefings are on request in the Claude project chat. A new scheduled briefing needs its own owner approval.
-- **Files kept:** `.agents/skills/` (the discovery adapters Codex and Grok Build read) is kept unused. `.claude/skills/` is Claude's set. The `.gitignore` rules for `.codex/` and `.grok/` stay as protection.
+- **Files kept:** `.agents/skills/` (the discovery adapters Codex and Grok Build read) is kept; Grok Build still uses it. `.claude/skills/` is Claude's set. The `.gitignore` rules for `.codex/` and `.grok/` stay as protection.
 - **Old Codex folder:** on 2026-12-03 no repository file, Git configuration, hook or worktree pointed at `C:\Users\doubl\Documents\Codex`; neither did the SchwabGateway project.
-- **Outside this repository (owner action):** the ChatGPT-side Alfred task, the Grok Build folder trust (DEC-009) and the user-level `OPENAI_API_KEY` variable that T-002 flagged are not changed by this decision.
+- **Outside this repository (owner action):** the ChatGPT-side Alfred task and the user-level `OPENAI_API_KEY` variable that T-002 flagged are not changed by this decision.
+- **Amended (2026-12-03, owner: keep Grok):** the Grok part of this decision is reversed. Grok Build and Grok Bot are **active** again in their P-001 roles, and DEC-009's Grok Build folder trust stays in force. ChatGPT, Codex and Alfred remain retired. Live documents that marked Grok retired were updated to match; DEC-012's reviewer route is unchanged by this amendment.
 - **DEC-008 closeout:** this change edits README.md and STATUS.md. Until both are republished to their existing Drive IDs and verified, **Drive publication is pending** and Claude Duet will see the older Drive copies.

@@ -2,7 +2,7 @@
 
 This file is the entry point for any AI agent working in this repository. Vendor-specific files such as `CLAUDE.md` only point here; they do not add or override rules.
 
-**Active assistants (DEC-013, 2026-12-03): Claude only.** Claude Code works in the local repository; Claude Duet reads the published Drive references. ChatGPT, Codex, Alfred, Grok Build and Grok Bot are **retired (2026-12-03)**. Their past work stays on record and valid within its recorded scope, but do not route work to them, hand off to them or describe them as current participants.
+**Active assistants (DEC-013 as amended, 2026-12-03): Claude, Grok Build and Grok Bot.** Claude Code works in the local repository; Claude Duet reads the published Drive references; Grok Build and Grok Bot remain active in their P-001 roles. ChatGPT, Codex and Alfred are **retired (2026-12-03)**. Their past work stays on record and valid within its recorded scope, but do not route work to them, hand off to them or describe them as current participants.
 
 ## 1. Project purpose and scope
 
@@ -68,5 +68,5 @@ Do not generalize an empirical finding beyond its stated instrument and period. 
 - **Decisions** are recorded in `decisions/DECISIONS.md`.
 - **Operational test results** are in `tasks/results/`.
 - **Drive publication history** is tracked in `tasks/PUBLICATION.md`.
-- **Analytical skills** are in `skills/` (I-003, complete). Claude's discovery adapters are in `.claude/skills/`. `.agents/skills/` held the Codex/Grok adapters and is kept unused since DEC-013.
+- **Analytical skills** are in `skills/` (I-003, complete). Claude's discovery adapters are in `.claude/skills/`. `.agents/skills/` holds the adapters Grok Build reads (Codex, retired under DEC-013, also used them).
 - Work on one assignment at a time. When it is complete, report the result and stop.
