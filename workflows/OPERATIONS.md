@@ -1,6 +1,8 @@
 # AITradeIntel — operating guide
 
-This is the I-004 workflow entry point. Kevin asks a normal question; one capable assistant selects the relevant procedure and delivers the answer. No permanent lead is appointed and no automatic multi-assistant orchestration is implied.
+This is the I-004 workflow entry point. Kevin asks a normal question; Claude selects the relevant procedure and delivers the answer. No automatic multi-assistant orchestration is implied.
+
+**Claude-only since 2026-12-03 (DEC-013).** Claude Code works locally; Claude Duet uses the published Drive references. ChatGPT, Codex, Alfred, Grok Build and Grok Bot are retired (2026-12-03), and so is the scheduled Alfred briefing. Mentions of them below are marked as retired or historical.
 
 ## Access and routing
 
@@ -16,12 +18,12 @@ When Kevin asks which movers deserve attention, asks for a ranked shortlist, or 
 
 1. Fix the question, criteria, horizon and CT cutoff. For movers, check each issuer's fresh announcement and timing, comparable peer or sector returns over the same window, price, spread, float, the specified relative-volume calculation and the actual breakout condition. Distinguish chart interest from a verified catalyst and screen eligibility. Identify where a broad ETF is a weak peer comparison. Report fewer names when warranted. For forecasts, define the starting observation, horizon, scoring criterion, assumptions and invalidation.
 2. Give a fresh second model the same instruments, cutoff, horizon, neutral evidence and primary-source links, in neutral order, without either analyst's conclusions or chat history. Share only permitted market inputs. Let the reviewer check public evidence available by cutoff, challenge the shortlist or forecast and identify omissions. Complete the first assessment separately.
-3. In the repository-backed ChatGPT conversation, use a fresh, different-model reviewer in the existing subscription session when available. A verified subscription-authenticated local CLI is another route. For CLI use check sign-in mode first and exclude API-key/billed fallback from the child process. A readiness check, historical test, or failed launch is not a completed review.
+3. Use a fresh Claude session or subagent as the reviewer, preferably a different Claude model, through the existing Claude subscription. Give it only the neutral packet from step 2. Both reviewers come from one provider, so state that this is same-provider review, not cross-provider corroboration. Never use an API-key or billed fallback. A readiness check, historical test or failed launch is not a completed review. *(Retired 2026-12-03: the ChatGPT in-conversation reviewer and local Codex CLI routes.)*
 4. Read the actual reviewer response. Identify both participants, the cutoff, the material disagreement or omission, and what changed or why the first conclusion stands. Check any new source before adopting it. Reviewers using the same feed or filing do not independently corroborate that input. If a reviewer cannot finish through an authorized route, lead with **single-model review**, name the blocker, and deliver the supported analysis.
 
 ## Briefing workflow
 
-**Owner-facing use:** ask Alfred or another available assistant for a briefing for a named date/session, or use a separately approved existing schedule. The former T-001 run was one-time. I-004 does not make it recurring, create another schedule or promise unattended delivery.
+**Owner-facing use:** ask Claude for a briefing for a named date/session. There is no scheduled briefing: the Alfred weekday 07:00 CT task was retired on 2026-12-03 (DEC-013), and a new schedule needs its own owner approval. The former T-001 run was one-time.
 
 1. Establish requested date/session, actual cutoff, current time and delivery destination. If the pre-market window has passed, label an on-demand update with its real cutoff; never backdate it to 7 a.m.
 2. Retrieve the primary event calendar and meaningful overnight/company developments. Use F3 for backdrop, F1/F2 for substantive catalysts and F9 for uncertain headlines. Use F6 for a relevant cross-asset claim and F7 only for levels with verified contract/session/time provenance. Inverse products require F8 and current issuer verification.
@@ -59,21 +61,21 @@ Update the result/status records, finalize the published references, commit the 
 
 Rollback is removal of only this assignment's generated project adapters and restoration of the recorded prior reference versions/source commits. No user authentication, global settings, original knowledge or prior results need alteration.
 
-DEC-009 separately records Kevin's approved Grok trust for this project and one read-only check. That native vendor trust persists outside Git; restoring repository files does not revoke it. If Kevin requests revocation, use the vendor's supported trust controls for this folder, without disabling trust globally or editing its private store directly.
+DEC-009 separately records Kevin's approved Grok trust for this project and one read-only check (Grok retired 2026-12-03 under DEC-013). That native vendor trust persists outside Git; restoring repository files does not revoke it. If Kevin requests revocation, use the vendor's supported trust controls for this folder, without disabling trust globally or editing its private store directly.
 
 ## Quantitative research: existing data route
 
 Use `C:\Users\doubl\Projects\SchwabGateway\src\mcp.mjs` in its default market-only profile for authorized local market reads. I-005 directly demonstrated `/NQZ26` minute history; do not repeat D-002's untested no-futures-history claim as a current limit. Moomoo US futures access must not be assumed from a reported cloud-MCP measurement. Check this study's recorded actual coverage before promising a long sample. Account profiles, credentials files and account tools are outside analytical-study scope.
 
-The supported gateway health tool distinguishes authentication from safety/ownership and freshness. In I-005, inline Codex JavaScript workers caused ownership-conflict; resetting this chat's own JavaScript session restored access without weakening the guard. Use named calculation scripts, not persistent inline Node workers, during gateway reads. After browser-based publication, reset this chat's JavaScript session and confirm gateway health; do not kill other applications or change the guard. If that does not restore access, name the actual blocker and stop dependent reads.
+The supported gateway health tool distinguishes authentication from safety/ownership and freshness. In I-005 (historical, before DEC-013), inline Codex JavaScript workers caused ownership-conflict; resetting this chat's own JavaScript session restored access without weakening the guard. Use named calculation scripts, not persistent inline Node workers, during gateway reads. After browser-based publication, reset this chat's JavaScript session and confirm gateway health; do not kill other applications or change the guard. If that does not restore access, name the actual blocker and stop dependent reads.
 
 Record the hypothesis, fixed dates/contract, calendar, bar convention, exclusions, model, holdout and limits before a study. Preserve failed attempts and method amendments. Keep raw bars in memory unless retention is specifically permitted and assigned; save only approved aggregate results and provenance. Missing coverage or an unsupported hypothesis is an acceptable result, not a reason to change the test after seeing outcomes. Use the I-005 specification and results as the concrete example; it does not authorize a second experiment.
 
 ## I-006 daily operation and data readiness
 
-The owner approved activation on 2026-12-01. The intended recurring brief is 07:00 America/Chicago on weekdays in the existing private Alfred conversation. Its saved task is being verified in I-006; use that assignment/result and current STATUS for actual saved parameters and delivery evidence, not T-001's expired one-time schedule. No separate Codex reminder, lesson schedule or duplicate briefing is needed.
+The owner approved activation on 2026-12-01. **Retired (2026-12-03, DEC-013):** the recurring 07:00 CT weekday brief in Alfred's ChatGPT conversation. It was a ChatGPT-side task, not a Windows task; no replacement schedule exists. I-006's on-demand, learning and data-client parts continue.
 
-For normal questions, use the current repository-backed project conversation; choose and apply one relevant procedure. Alfred supplies the briefing in his existing conversation. Other assistants remain available for explicitly assigned work; Kevin need not carry routine validation prompts between all seven. ChatGPT's original planning/coordination role and the original prohibition on a custom orchestration engine remain unchanged. This workflow is not automatic cross-assistant task routing.
+For normal questions, use the Claude project conversation; choose and apply one relevant procedure. Briefings are on request. The original prohibition on a custom orchestration engine remains. *(Retired 2026-12-03: Alfred's briefing role, ChatGPT's planning/coordination role and the other non-Claude assistants.)*
 
 For a local live-market request:
 

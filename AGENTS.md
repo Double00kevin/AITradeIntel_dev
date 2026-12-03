@@ -1,6 +1,8 @@
 # AGENTS.md — Shared instructions for every AI agent
 
-This file is the vendor-neutral entry point for any AI agent working in this repository (Claude Code, Codex, Grok Build or another agent). Vendor-specific files such as `CLAUDE.md` only point here; they do not add or override rules.
+This file is the entry point for any AI agent working in this repository. Vendor-specific files such as `CLAUDE.md` only point here; they do not add or override rules.
+
+**Active assistants (DEC-013, 2026-12-03): Claude only.** Claude Code works in the local repository; Claude Duet reads the published Drive references. ChatGPT, Codex, Alfred, Grok Build and Grok Bot are **retired (2026-12-03)**. Their past work stays on record and valid within its recorded scope, but do not route work to them, hand off to them or describe them as current participants.
 
 ## 1. Project purpose and scope
 
@@ -19,11 +21,11 @@ AITradeIntel_dev is an AI-assisted trading intelligence operation for one owner 
 |---|---|---|
 | **Authoritative repository** | `C:\Users\doubl\Projects\AITradeIntel_dev` (local) | The source of truth. All edits happen here. |
 | **Private version-controlled backup** | `https://github.com/Double00kevin/AITradeIntel_dev` (private; Git remote `origin`) | A mirror of the local Git history. It is not edited directly. |
-| **Published reference copies** | Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev | Read-only copies for agents that can only reach Drive. The owner publishes them manually. |
+| **Published reference copies** | Google Drive / Master Trading / 08 - Projects / AITradeIntel_dev | Read-only copies for agents that can only reach Drive (currently Claude Duet). Published manually by the owner, or by an agent closing an approved assignment under DEC-008. |
 
 - If any copy disagrees with the local repository, the local repository wins. Drive copies can lag behind; `tasks/PUBLICATION.md` records what was last published and what needs republishing.
 - **GitHub rules:** push committed work to `origin` only. Never force-push, rewrite published history or change the repository's visibility.
-- **Drive rules:** publication is manual and done by the owner. There is no automatic sync. Do not set one up, and do not modify Drive without an owner-approved assignment.
+- **Drive rules:** publication is manual. There is no automatic sync; do not set one up. The owner publishes, except that DEC-008 lets an agent republish README.md and tasks/STATUS.md to their existing Drive files when closing an approved assignment that changed them. Any other Drive change needs an owner-approved assignment.
 
 ## 3. Knowledge retrieval and version rules
 
@@ -58,7 +60,7 @@ Do not generalize an empirical finding beyond its stated instrument and period. 
 - **No unauthorized charges.** Do not buy, subscribe, upgrade, open accounts or use pay-per-use API billing without the owner's explicit approval.
 - **No unauthorized data collection or storage.** Respect each data vendor's terms. D-002 documents restrictions for TradingView, MenthorQ and Investing.com. Do not store market data in this repository unless an assignment approves it and its license allows it. Never store credentials, tokens or account data.
 - **No scope expansion without owner approval.** Do the assigned task and stop. Propose follow-ups; do not start them.
-- **No unnecessary multi-agent delegation.** Delegate to another AI agent only when the assignment calls for it or the owner approves it. Do not run repetitive cross-verification loops. One focused verification is enough unless the owner asks for more.
+- **No unnecessary multi-agent delegation.** Delegate only to another Claude session or subagent, and only when the assignment calls for it, the owner approves it, or DEC-012 applies. Do not run repetitive cross-verification loops. One focused verification is enough unless the owner asks for more.
 
 ## 6. How work is organized
 
@@ -66,5 +68,5 @@ Do not generalize an empirical finding beyond its stated instrument and period. 
 - **Decisions** are recorded in `decisions/DECISIONS.md`.
 - **Operational test results** are in `tasks/results/`.
 - **Drive publication history** is tracked in `tasks/PUBLICATION.md`.
-- **Analytical skills** will go in `skills/` (that is assignment I-003, which is pending).
+- **Analytical skills** are in `skills/` (I-003, complete). Claude's discovery adapters are in `.claude/skills/`. `.agents/skills/` held the Codex/Grok adapters and is kept unused since DEC-013.
 - Work on one assignment at a time. When it is complete, report the result and stop.
